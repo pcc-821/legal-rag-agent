@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>法律顾问工作台</title>
+<link rel="stylesheet" href="/assets/workspace.css">
+<script src="/assets/workspace.js" defer></script>
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <a class="brand" href="/consultation">
+      <span class="brand-mark" aria-hidden="true">法</span>
+      <span class="brand-text">
+        <strong>法律顾问工作台</strong>
+        <small>PRIVATE COUNSEL</small>
+      </span>
+    </a>
+    <nav aria-label="主导航">
+      <a href="/documents" data-nav="documents">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 0 4 22V5.5z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"/></svg>
+        <span>知识库</span>
+      </a>
+      <a href="/ingest" data-nav="ingest">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M12 18v-6"/><path d="M9.5 14.5 12 12l2.5 2.5"/></svg>
+        <span>文档入库</span>
+      </a>
+      <a href="/retrieval" data-nav="retrieval">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/><path d="M8.5 11h5"/></svg>
+        <span>检索验证</span>
+      </a>
+      <a href="/consultation" data-nav="consultation">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3v18"/><path d="M5 7h14"/><path d="m5 7-2.5 6a3.5 3.5 0 0 0 5 0L5 7z"/><path d="m19 7-2.5 6a3.5 3.5 0 0 0 5 0L19 7z"/><path d="M8 21h8"/></svg>
+        <span>法律咨询</span>
+      </a>
+      <a href="/tools" data-nav="tools">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10"/><path d="M7 13h4"/><path d="M7 17h4"/><rect x="13" y="13" width="4" height="4" rx="0.5"/></svg>
+        <span>办案工具箱</span>
+      </a>
+    </nav>
+    <div class="sidebar-foot">
+      <span class="foot-badge">PRC STATUTES &amp; GUIDING CASES</span>
+      <p>中国大陆现行法规与指导案例核验系统</p>
+    </div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <div class="topbar-crumb">
+        <span class="topbar-kicker">WORKSPACE</span>
+        <span id="path-label">工作台</span>
+      </div>
+      <button type="button" id="auth-open" class="button auth-pill">
+        <span class="auth-dot" id="auth-dot" aria-hidden="true"></span>
+        <span id="user-label">设置访问密钥</span>
+      </button>
+    </header>
+    <main id="main">
+      <section data-page="documents" hidden>
+        <div class="page-head">
+          <div>
+            <span class="page-eyebrow">KNOWLEDGE REPOSITORY</span>
+            <h1>知识库</h1>
+            <p>浏览现行法规、官方指导案例与合同文本，查看原文片段与向量/图谱索引状态。</p>
+          </div>
+          <a class="button primary" href="/ingest">导入文档</a>
+        </div>
+        <div class="card">
+          <form id="catalog-form" class="toolbar">
+            <label class="grow">搜索文档<input id="catalog-query" type="search" placeholder="输入文档标题或 ID 关键词" maxlength="200"></label>
+            <label>资料类型<select id="catalog-kind"><option value="">全部类型</option><option value="statute">法规</option><option value="case">案例</option><option value="contract">合同</option></select></label>
+            <button class="button neutral">查询</button>
+          </form>
+          <p id="catalog-status" class="status" role="status"></p>
+          <div class="table-wrap"><table><thead><tr><th>文档</th><th>类型</th><th>原文片段</th><th>索引状态</th><th>操作</th></tr></thead><tbody id="catalog-rows"></tbody></table></div>
+          <div id="catalog-pages" class="pager" hidden><button type="button" id="catalog-prev" class="button neutral">上一页</button><span id="catalog-page"></span><button type="button" id="catalog-next" class="button neutral">下一页</button></div>
+        </div>
+      </section>
+
+      <section data-page="ingest" hidden>
+        <div class="page-head">
+          <div>
+            <span class="page-eyebrow">DOCUMENT INGESTION</span>
+            <h1>文档入库</h1>
+            <p>导入结构化清单或粘贴条款原文，建立可精确定位、可隔离核验的私有或公开资料版本。</p>
+          </div>
+        </div>
+        <form class="card" id="import-form">
+          <div class="split-title"><h2>导入方式</h2><button class="link-button" type="button" id="download-template">下载 JSON 示例</button></div>
+          <div class="segmented" role="group" aria-label="导入方式">
+            <button class="active" type="button" data-import="json" aria-pressed="true">JSON 文件</button>
+            <button type="button" data-import="text" aria-pressed="false">文本录入</button>
+          </div>
+          <div id="import-json" class="form-block">
+            <label class="file-drop" for="json-files"><span class="file-title">选择 JSON 或 JSONL 文件</span><span>支持单批导入多份法规、案例或合同，自动生成全文与向量索引</span><input id="json-files" type="file" accept=".json,.jsonl,application/json" multiple></label>
+            <p id="json-summary" class="muted" aria-live="polite"></p>
+          </div>
+          <div id="import-text" class="form-block" hidden>
+            <div class="fields">
+              <label>标题<input id="import-title" maxlength="200" placeholder="例如 设备采购合同"></label>
+              <label>文档类型<select id="import-kind"><option value="contract">合同</option><option value="statute">法规</option><option value="case">案例</option></select></label>
+              <label>文档 ID<input id="import-id" maxlength="96" placeholder="留空则自动生成"></label>
+              <label>版本<input id="import-version" maxlength="100" placeholder="例如 2026 年修订版" value="v1"></label>
+            </div>
+            <div id="official-fields" class="fields" hidden>
+              <label>发布机关<input id="import-publisher" maxlength="120"></label>
+              <label>官方链接<input id="import-url" type="url" maxlength="1024"></label>
+              <label>核验日期<input id="import-verified" type="date"></label>
+              <label>适用地域<input id="import-region" maxlength="50" value="全国"></label>
+              <label id="effective-field">生效日期<input id="import-effective" type="date"></label>
+              <label id="expiry-field">失效日期（选填）<input id="import-expires" type="date"></label>
+            </div>
+            <label>原文<textarea id="import-body" rows="7" maxlength="180000" placeholder="粘贴原文。以“第一条”等开头的条款将按条智能拆分。"></textarea></label>
+            <label class="compact-file">也可选择文本文件<input id="text-file" type="file" accept=".txt,.md,text/plain,text/markdown"></label>
+          </div>
+          <div class="form-block option-grid">
+            <label class="checkbox"><input type="checkbox" id="import-text-only"> 只建立全文索引</label>
+            <label class="checkbox"><input type="checkbox" id="import-graph"> 为合同生成图谱</label>
+            <label class="checkbox"><input type="checkbox" id="import-cloud"> 允许在线模型使用本批资料</label>
+          </div>
+          <div class="card-actions"><span class="muted">通过网页入库的合同仅当前访问账号可见。</span><button class="button primary" id="import-submit">开始入库</button></div>
+        </form>
+        <div id="import-result" class="card result-block" aria-live="polite" hidden><h2>入库进度</h2><p id="import-status" class="status"></p><progress id="import-progress" max="1" value="0"></progress><div id="import-items"></div></div>
+      </section>
+
+      <section data-page="retrieval" hidden>
+        <div class="page-head">
+          <div>
+            <span class="page-eyebrow">RETRIEVAL DIAGNOSTICS</span>
+            <h1>检索验证</h1>
+            <p>检查 BM25、Qwen3 向量语义与合同图谱各通道命中排序，直查每条依据的完整原文。</p>
+          </div>
+        </div>
+        <form class="card" id="search-form">
+          <label>检索词<input id="search-query" type="search" maxlength="300" placeholder="例如 劳动者不能胜任工作解除劳动合同 / 乙方交付期限" required></label>
+          <div class="fields search-fields">
+            <label>资料类型<select id="search-kind"><option value="">不限</option><option value="statute">法规</option><option value="case">案例</option><option value="contract">合同</option></select></label>
+            <label>检索方式<select id="search-mode"><option value="hybrid">混合检索</option><option value="bm25">关键词 BM25</option><option value="vector">向量检索</option><option value="graph">合同图谱</option></select></label>
+            <label>精确定位（选填）<input id="search-exact" maxlength="160" placeholder="条号、案号或条款名"></label>
+          </div>
+          <label>选择合同（选填）<select id="search-contracts" class="contract-selector" multiple size="3"></select></label>
+          <div id="graph-controls" class="fields" hidden>
+            <label>图谱查询<select id="search-template">
+              <option value="auto">按检索词自动选择</option><option value="party">当事人</option>
+              <option value="obligation">履行义务</option><option value="deadline">履行期限</option>
+              <option value="amount">价款与金额</option><option value="remedy">违约责任</option>
+              <option value="guarantee">担保</option>
+            </select></label>
+            <label id="graph-role-field" hidden>义务人<select id="search-role">
+              <option value="">不限角色</option><option value="甲方">甲方</option><option value="乙方">乙方</option>
+              <option value="丙方">丙方</option><option value="丁方">丁方</option>
+            </select></label>
+          </div>
+          <div class="option-grid">
+            <label class="checkbox"><input type="checkbox" id="search-graph"> 混合检索按需加入合同图谱</label>
+            <label class="checkbox"><input type="checkbox" id="search-cloud"> 允许云端嵌入兜底</label>
+          </div>
+          <div class="card-actions"><p id="search-status" class="status" role="status"></p><button class="button primary" id="search-submit">检索</button></div>
+        </form>
+        <div id="search-summary" class="metrics" aria-live="polite"></div>
+        <div id="search-results" class="result-list"></div>
+      </section>
+
+      <section data-page="consultation" hidden>
+        <div class="page-head">
+          <div>
+            <span class="page-eyebrow">LEGAL COUNSELOR DESK</span>
+            <h1>法律咨询</h1>
+            <p>提交案情经过并按需关联私有合同，获得逐条核验法规与指导案例支撑的法律顾问意见书。</p>
+          </div>
+        </div>
+        <form class="card consult-card" id="consult">
+          <div class="consult-examples" id="consult-examples" aria-label="常见咨询场景示例">
+            <span class="examples-label">常见场景：</span>
+            <button type="button" class="example-chip" data-example="我在公司工作了2年8个月，月工资12000元，最近公司以工作表现不符合要求为由通知我离职，但此前没有明确告知考核标准，也没有培训或调岗。我的劳动合同和工资记录均已保留，请问是否违法解除、可主张多少赔偿金、该如何维权？">劳动违法解除（含2N测算）</button>
+            <button type="button" class="example-chip" data-example="股权转让协议约定受让方分期付款，现第二期款项50万元已逾期90天未付，年利率约定按6%计，请问能否主张解除合同或要求支付逾期利息？诉前催告与起诉需注意什么？">股权分期付款违约</button>
+            <button type="button" class="example-chip" data-example="朋友向我借款20万元，借条约定月利率2%（年利率24%），现已逾期180天仍未归还。请问法院对利息的保护上限是多少？起诉标的及诉讼费大约多少？">民间借贷逾期与利息上限</button>
+            <button type="button" class="example-chip" data-example="我在电商平台购买的全新高价电子设备存在严重质量问题且卖家拒绝退货退款，我能否主张退一赔三并要求平台协助维权？需要保留哪些证据？">消费欺诈与退一赔三</button>
+          </div>
+          <label id="message-label" for="message">你的问题</label>
+          <textarea id="message" maxlength="4000" rows="5" required placeholder="描述发生了什么，包括时间节点、金额、已保留证据及你的核心诉求。"></textarea>
+          <div id="consult-options" class="form-block">
+            <fieldset class="contract-choices"><legend>本次咨询使用的合同</legend>
+              <div id="consult-contracts"></div><p id="consult-contracts-summary" class="muted" role="status">未选择合同</p>
+            </fieldset>
+            <label class="checkbox"><input id="consult-cloud" type="checkbox"> 允许将检索词发送给硅基流动用于嵌入兜底</label>
+          </div>
+          <div id="consult-supplement" class="form-block" hidden>
+            <label id="consult-focus-field" hidden>本轮重点<select id="consult-focus"></select></label>
+            <label>读取补充材料到编辑框（TXT 或 Markdown）<input id="consult-file" type="file" accept=".txt,.md"></label>
+            <fieldset class="contract-choices"><legend>追加已入库合同</legend>
+              <div id="consult-add-contracts"></div><p id="consult-add-contracts-summary" class="muted" role="status">未选择追加合同</p>
+            </fieldset>
+            <div class="buttons">
+              <a href="/ingest" target="_blank" rel="noopener">文档入库</a>
+              <button id="consult-refresh-contracts" class="button neutral" type="button">刷新合同列表</button>
+            </div>
+          </div>
+          <div class="stage-banner" id="consult-stage" hidden>
+            <span class="stage-pulse" aria-hidden="true"></span>
+            <span id="consult-stage-text">正在启动法律检索与核验…</span>
+          </div>
+          <div class="card-actions"><p class="status" id="consult-status" role="status"></p><div class="buttons">
+            <button id="consult-end" class="button neutral" type="button" hidden>结束咨询</button>
+            <button id="consult-reset" class="button neutral" type="button" hidden>开始新咨询</button>
+            <button id="consult-submit" class="button primary">提交问题</button>
+          </div></div>
+        </form>
+        <div class="card result-block" id="consult-answer" aria-label="咨询答复" hidden></div>
+      </section>
+
+      <section data-page="tools" hidden>
+        <div class="page-head">
+          <div>
+            <span class="page-eyebrow">PRACTICAL COUNSELOR SUITE</span>
+            <h1>办案工具箱</h1>
+            <p>高精度确定性法定金额测算与四类高频法律文书一键起草，严格隔离未核验信息。</p>
+          </div>
+        </div>
+        <div class="tools-grid">
+          <div class="card tool-panel" id="calc-card">
+            <div class="split-title">
+              <div>
+                <span class="panel-tag">DETERMINISTIC CALCULATOR</span>
+                <h2>确定性法律计算器</h2>
+              </div>
+            </div>
+            <div class="segmented" id="calc-tabs" role="group" aria-label="选择计算器类型">
+              <button type="button" class="active" data-calc-tool="labor_compensation" aria-pressed="true">劳动补偿 2N/N</button>
+              <button type="button" data-calc-tool="overdue_interest" aria-pressed="false">逾期利息</button>
+              <button type="button" data-calc-tool="litigation_fee" aria-pressed="false">财产诉讼费</button>
+              <button type="button" data-calc-tool="legal_deadline" aria-pressed="false">法定时效</button>
+            </div>
+            <form id="calc-form" class="form-block">
+              <div id="calc-panel-labor" class="fields">
+                <label>月均工资（元）<input id="calc-salary" type="number" min="1" step="0.01" placeholder="例如 12000" value="12000"></label>
+                <label>计算方式<select id="calc-labor-mode">
+                  <option value="illegal_2n">违法解除赔偿金（2N）</option>
+                  <option value="n_plus_1">无过失辞退（N+1）</option>
+                  <option value="severance_n">经济补偿金（N）</option>
+                </select></label>
+                <label>工作整年数<input id="calc-years" type="number" min="0" step="1" value="2"></label>
+                <label>余下月数<input id="calc-months" type="number" min="0" max="11" step="1" value="8"></label>
+                <label>当地社平工资（选填）<input id="calc-avg-salary" type="number" min="1" step="0.01" placeholder="超过3倍封顶时填写"></label>
+              </div>
+              <div id="calc-panel-interest" class="fields" hidden>
+                <label>拖欠本金（元）<input id="calc-principal" type="number" min="1" step="0.01" value="100000"></label>
+                <label>逾期天数（天）<input id="calc-days" type="number" min="0" step="1" value="180"></label>
+                <label>约定年利率（%，留空按LPR）<input id="calc-rate" type="number" min="0" step="0.01" placeholder="例如 15.0"></label>
+                <label>一年期 LPR（%）<input id="calc-lpr" type="number" min="0.01" step="0.01" value="3.1"></label>
+              </div>
+              <div id="calc-panel-fee" class="fields" hidden>
+                <label>争议标的额（元）<input id="calc-amount" type="number" min="0" step="0.01" value="100000"></label>
+                <label class="checkbox span-2"><input id="calc-simplified" type="checkbox"> 适用简易程序 / 调解 / 撤诉减半收取</label>
+              </div>
+              <div id="calc-panel-deadline" class="fields" hidden>
+                <label>起算日期<input id="calc-event-date" type="date"></label>
+                <label>期限类型<select id="calc-deadline-type">
+                  <option value="labor_arbitration_1y">劳动争议仲裁申请时效（1年）</option>
+                  <option value="civil_3y">一般民事诉讼时效（3年）</option>
+                  <option value="labor_lawsuit_15d">不服仲裁裁决起诉期（15日）</option>
+                </select></label>
+                <label>核验基准日（默认今天）<input id="calc-as-of" type="date"></label>
+              </div>
+              <div class="card-actions">
+                <p id="calc-status" class="status" role="status"></p>
+                <button type="submit" id="calc-submit" class="button primary">立即精确测算</button>
+              </div>
+            </form>
+            <div id="calc-output" class="calc-output" aria-live="polite" hidden></div>
+          </div>
+
+          <div class="card tool-panel" id="draft-card">
+            <div class="split-title">
+              <div>
+                <span class="panel-tag">LEGAL DOCUMENT DRAFTER</span>
+                <h2>法律文书一键起草</h2>
+              </div>
+            </div>
+            <div class="doc-picker" id="draft-templates" role="group" aria-label="选择文书类型">
+              <button type="button" class="doc-choice active" data-doc-type="labor_arbitration" aria-pressed="true">
+                <strong>劳动仲裁申请书</strong>
+                <small>2N 赔偿金 / 欠薪 / 年假</small>
+              </button>
+              <button type="button" class="doc-choice" data-doc-type="civil_complaint" aria-pressed="false">
+                <strong>民事起诉状</strong>
+                <small>合同违约 / 追款 / 赔偿</small>
+              </button>
+              <button type="button" class="doc-choice" data-doc-type="lawyer_letter" aria-pressed="false">
+                <strong>律师函 / 催告函</strong>
+                <small>正式书面催告 / 中断时效</small>
+              </button>
+              <button type="button" class="doc-choice" data-doc-type="negotiation_outline" aria-pressed="false">
+                <strong>协商谈判方案</strong>
+                <small>底线测算 / 沟通话术要点</small>
+              </button>
+            </div>
+            <form id="draft-form" class="form-block">
+              <div class="fields">
+                <label>己方（申请人 / 原告 / 致函方）<input id="draft-applicant" maxlength="200" placeholder="留空则保留[待填写]占位符"></label>
+                <label>对方（被申请人 / 被告 / 收函方）<input id="draft-respondent" maxlength="200" placeholder="例如 XX科技有限公司"></label>
+                <label>主张总金额（元，选填）<input id="draft-amount" type="number" min="0" step="0.01" placeholder="如已绑定咨询将自动带入测算额"></label>
+                <label>关联咨询记录 ID（选填）<input id="draft-thread" maxlength="64" placeholder="自动带入最近一次咨询上下文"></label>
+              </div>
+              <label>核心事实与争议经过<textarea id="draft-facts" rows="4" maxlength="6000" placeholder="可简要描述时间、协议及违约/辞退情况；若关联咨询记录且留空，将自动提取当轮案情。"></textarea></label>
+              <label>具体请求事项（选填，留空使用标准诉求模板）<textarea id="draft-requests" rows="3" maxlength="3000" placeholder="例如：请求裁决支付违法解除赔偿金 72,000 元、未休年假工资……"></textarea></label>
+              <div class="option-grid">
+                <label class="checkbox"><input type="checkbox" id="draft-use-llm" checked> 启用 AI 顾问润色（遵循严格防幻觉与个人隐私占位守卫）</label>
+              </div>
+              <div class="card-actions">
+                <p id="draft-status" class="status" role="status"></p>
+                <button type="submit" id="draft-submit" class="button primary">一键生成文书草稿</button>
+              </div>
+            </form>
+            <div id="draft-output" class="draft-output" aria-live="polite" hidden>
+              <div class="report-toolbar">
+                <span class="mode-badge" id="draft-badge">模板生成</span>
+                <div class="buttons">
+                  <button type="button" id="draft-copy" class="button neutral">复制文书</button>
+                  <button type="button" id="draft-download" class="button neutral">导出 .md</button>
+                </div>
+              </div>
+              <p id="draft-disclaimer" class="muted"></p>
+              <div id="draft-preview" class="advisory-report"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+<dialog id="auth-dialog" aria-labelledby="auth-title">
+  <form id="auth-form">
+    <div class="split-title"><h2 id="auth-title">项目访问密钥</h2><button id="auth-close" type="button" class="button neutral">关闭</button></div>
+    <p>填写项目配置中分配给你的访问密钥，以连接当前工作台。</p>
+    <label>访问密钥<input type="password" id="auth-token" autocomplete="off" required></label>
+    <p id="auth-status" class="status" role="status"></p>
+    <div class="card-actions"><button id="sign-out" class="link-button" type="button" hidden>退出登录</button><button class="button primary" id="auth-submit">连接工作台</button></div>
+  </form>
+</dialog>
+<dialog id="detail-dialog" aria-labelledby="detail-title">
+  <div class="split-title"><h2 id="detail-title">原文</h2><button id="detail-close" type="button" class="button neutral">关闭</button></div>
+  <div id="detail-body" aria-live="polite"></div>
+</dialog>
+</body>
+</html>

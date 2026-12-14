@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cn-legal-agent"
+version = "0.1.0"
+description = "中文法律咨询与合同证据检索"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115,<1", "uvicorn>=0.32,<1", "httpx>=0.28,<1",
+  "pydantic-settings>=2.7,<3", "langgraph>=1,<2",
+  "langgraph-checkpoint-postgres>=3,<4", "psycopg[binary,pool]>=3.2,<4",
+  "pgvector>=0.3,<1", "neo4j>=5.28,<7", "jieba==0.42.1",
+  "rank-bm25==0.2.2", "tzdata>=2025.2",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+legal-agent = "legal_agent.cli:main"
+
+[tool.setuptools.package-data]
+legal_agent = ["*.html", "*.css", "*.js", "*.sql", "skills/*/SKILL.md"]

@@ -1,0 +1,2025 @@
+{
+  "n": 100,
+  "evaluator": "siliconflow:deepseek-ai/DeepSeek-R1-0528-Qwen3-8B (free, fallback=Qwen/Qwen3-8B)",
+  "wins": {
+    "B": 88,
+    "tie": 9,
+    "A": 3
+  },
+  "avg_baseline_A": {
+    "accuracy": 2.63,
+    "completeness": 2.6,
+    "citation_fidelity": 2.96,
+    "clarity": 2.74,
+    "actionability": 2.5
+  },
+  "avg_plan_a_B": {
+    "accuracy": 3.97,
+    "completeness": 3.99,
+    "citation_fidelity": 4.02,
+    "clarity": 3.98,
+    "actionability": 3.86
+  },
+  "details": [
+    {
+      "a": {
+        "accuracy": 4,
+        "completeness": 3,
+        "citation_fidelity": 5,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 5,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在内容完整性、清晰度和实用性方面表现更优，通过结构化呈现和实务要点补充提升了回答价值。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0407"
+    },
+    {
+      "a": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "tie",
+      "comment": "两版答复在核心法条引用与核心情形覆盖上均完整，新版B通过表格化呈现提升结构清晰度与实务指导性，但未显著超越旧版A的准确性与完整性，故判定为平局。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0820"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在准确性、完整性、清晰度和可操作性上表现更优，直接回答了问题并补充了通知义务和债务人履行的关键点，引用更全面且结构清晰；旧版A虽引用正确但未解决网贷平台资质问题，遗漏了通知债务人等核心条款，导致准确性与完整性扣分。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1215"
+    },
+    {
+      "a": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在核心法律依据引用准确、结构清晰、遗漏旧法引用方面表现更优，尤其在accuracy和citation_fidelity维度得分更高；但clarity和actionability维度略逊于A版的多法条引用和实务细节。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0126"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B更全面准确地引用了司法解释第二十八条，详细阐述了三种逾期利息计算情形及法律后果，符合参考法条要求；而旧版A虽引用了《民法典》第六百七十六条，但未充分展开司法解释第二十八条的具体规定，遗漏了关键例外情形，导致准确性与完整性不足。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0948"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在引用法条准确性、完整性、引用规范性及行动建议全面性上优于旧版A，但部分表述可进一步简化。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1091"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 3,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B引用了正确的《民法典》条款，覆盖了问题的核心，而旧版A引用了已被废止的司法解释条款，且未全面覆盖问题。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0192"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B全面准确引用法条，覆盖当事人另有约定情形，结构清晰；旧版A错误引用保险费为成立要件，遗漏关键例外，引用条文超出系统清单。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0307"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在引用法条和结构上更全面，引用了核心条款并补充了指导案例，但未明确区分被告类型；旧版A覆盖了主要被告范围但存在引用冗余和未命中关键例外情形。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0125"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B全面覆盖了《民法典》第四百五十二条两款内容，准确区分孳息与所有权，提供实务操作指引，优于仅引用第一款且遗漏费用充抵规则的旧版A。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1062"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 2,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "新版B准确引用民法典核心条款（第三百五十四条），结构清晰，覆盖关键例外情形，无旧法引用或无关案例污染；旧版A存在重复冗余、引用被废止旧法（城市房地产管理法）、遗漏关键条款（如第六百五十九条登记要求），且未明确区分合同成立与物权变动。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1422"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在准确性、完整性、引用忠实度、清晰度和可操作性上均优于旧版A，尤其在全面覆盖构成要件、例外情形及实务要点方面表现更优，而旧版A存在部分要点未核对完成及表述不够系统化的问题。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0450"
+    },
+    {
+      "a": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 1,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B全面准确引用《民法典》第八百九十五条，清晰界定核心责任与例外情形，并提供实务操作建议，得分显著高于未提供实质性答复的旧版A。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0264"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在accuracy、completeness、clarity和actionability维度得分更高，尤其在详细阐述欺诈构成要件、例外情形及实务要点方面表现更优；而旧版A因未充分说明虚假情况与合同订立的关联性及例外情形，导致相关维度扣分。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0396"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 4,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "旧版A遗漏了主债权消灭、债权人放弃担保物权等关键情形，accuracy与completeness扣分；新版B全面覆盖留置权消灭的法定情形，结构清晰，引用完整，得分更高。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1069"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B全面覆盖了留置权与动产质押的法律性质、设立方式、权利实现及适用范围差异，引用法条更完整且包含司法解释，结构清晰、实务导向明确；旧版A仅重复引用核心条款，遗漏法定与约定本质差异及优先性规则，存在关键要素缺失。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1035"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 3,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "新版B全面准确引用民法典相关条款，完整覆盖合理核实义务、严重失实内容等核心要件，结构清晰且提供实务操作指引；旧版A存在法条引用错误，遗漏关键例外情形，准确性与完整性不足。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0128"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在引用法条准确性、完整性、引用忠实度、清晰度和可操作性方面均优于旧版A，尤其在明确区分物业责任与房屋质量问题、提供证据指引及结构化分析上表现突出，而旧版A存在关键条款引用偏差、遗漏核心法律关系分析及表述模糊的问题。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0997"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在accuracy、completeness、citation_fidelity、clarity和actionability维度得分更高，因其引用更全面的法律依据、提供详细的维权步骤和赔偿项目，并整合了指导案例，而旧版A存在重复引用同一法条、未充分说明例外情形及缺乏具体操作指引的问题。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0122"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 2,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 2,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "winner": "tie",
+      "comment": "新版B在引用法条时未严格命中核心条款（如未引用民法典相关证据规则），且存在未在来源清单中的条文引用，导致accuracy与citation_fidelity扣分；但其结构清晰、实务指引详尽，clarity与actionability得分较高。旧版A未命中核心条款且无实质内容，整体表现不及B，但B的法律适用准确性存疑，故判定为平局。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0188"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在全面覆盖供电/供热/供气/热力中断问题、引用更多相关法律条文、结构化分析和提供具体救济方案方面表现更优，但存在引用能源法第七十条（不在系统来源清单）的瑕疵；旧版A核心条款引用准确但遗漏了供热供气部分及未区分违约金与赔偿金概念。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0207"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在准确性、完整性、引用忠实度、清晰度和可操作性上均优于旧版A，尤其正确识别了消费保管合同的法律性质并引用了核心条款，而旧版A存在对关键条款的遗漏和误解。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0272"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在内容深度、结构清晰度和实用性方面表现更优，通过表格分析和实务建议显著提升了回答的完整性和可操作性。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0681"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B全面覆盖了合伙份额转让的法律规则，引用了《合伙企业法》第二十二条、第二十三条、第二十四条及《民法典》第九百七十四条，详细说明了转让条件、优先购买权、受让方权利及应对步骤，准确性、完整性、清晰度和可操作性均优于旧版A，后者遗漏了关键法条和优先购买权例外情形。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0482"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B更准确引用《民法典》核心条款，结构清晰，覆盖侵权与违约责任区别及实务要点，实用性更强；旧版A引用部分旧法但未扣分，内容重复且缺乏系统性。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0055"
+    },
+    {
+      "a": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 1,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "新版B全面准确引用民法典相关条款，清晰分析法律要件与举证责任，提供完整维权路径，而旧版A完全空白且未命中核心法条，故新版B胜出。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1124"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 1,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B全面引用《民法典》核心条款，结构清晰且包含实操指引；旧版A存在引用旧法、未覆盖赔偿范围等关键缺陷，且未正确标注新法衔接。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1456"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 1,
+        "clarity": 2,
+        "actionability": 1
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B准确引用民法典相关条款并全面分析赔偿责任，而旧版A错误引用传染病防治法且遗漏核心赔偿依据，导致关键缺陷。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0085"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "新版B正确引用《民法典》第九百九十条和第一百零九条，明确指出人身自由权属于人格权体系而非独立人格权，回答准确完整；旧版A错误地将概括保护误作独立人格权，存在核心法律理解瑕疵。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0152"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在核心法律条款引用（如《民法典》第八百三十二条）和维权步骤结构化呈现上优于旧版A，但存在引用未在系统清单中的《邮政法》第四十七条（citation_fidelity扣1分）；而旧版A在引用《民法典》条款时未命中核心免责情形，且未完整说明赔偿计算方法。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1468"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 2,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "winner": "B",
+      "comment": "新版B在accuracy和completeness上得分更高，详细列明了格式条款无效的具体情形及法律后果，clarity和actionability表现优异；但引用了系统清单外的条例，citation_fidelity扣分。旧版A存在关键法条引用错误及遗漏，整体质量明显不足。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0859"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在准确性、完整性和清晰度上更优，提供了更全面的结构和实务要点。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0001"
+    },
+    {
+      "a": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "新版B直接引用旅游法第二十八条并全面覆盖了固定经营场所、营业设施、注册资本、经营管理人员和导游等核心条件，同时补充了高风险项目许可、网络经营合规等要点，准确性与完整性显著优于旧版A的遗漏与偏重安全义务的缺陷。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0813"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 3,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在结构化表达和风险提示方面更优，但未直接引用查询参考法条《旅游法》第十三条，导致accuracy扣分。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0840"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "winner": "B",
+      "comment": "新版B在准确性、完整性、清晰度上表现更优，但未引用参考法条中的'第六条'导致引用忠实度扣分；旧版A在引用法律条文方面更全面，但未明确区分合伙人税种。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0488"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "winner": "B",
+      "comment": "新版B虽未展开分析但严格遵循来源清单引用，未触犯红线；旧版A引用了已被民法典吸收的旧法（刑法第三十六条），且未直接引用核心法条（民法典465条），存在关键条款遗漏与引用偏差。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1529"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在引用《民法典》第七百五十三条的基础上，更全面地分析了处分行为的法律后果、例外情形及救济路径，结构清晰，实用性更强；旧版A存在表述冗余、重复及未覆盖关键例外情形的问题。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1304"
+    },
+    {
+      "a": {
+        "accuracy": 4,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 4,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在准确性、完整性、引用忠实度、清晰度和可操作性上均优于旧版A，尤其在引用更直接的法律条款和结构化呈现信息方面表现突出。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1212"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在法律准确性、完整性、清晰度和可操作性上表现更优，引用了更全面的法条和司法解释，结构化分析覆盖了权属确认、要件例外及救济途径；但存在引用指导案例未在系统清单中出现及引用物管条例（可能已被废止）的瑕疵。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1003"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 2,
+        "actionability": 1
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在accuracy、completeness、clarity和actionability维度得分显著高于旧版A，完整解析了《民法典》第五百四十五条的三种例外情形并提供实务操作指引；但其引用的指导案例152号与95号与债权转让主题关联性较弱，citation_fidelity扣分项未达红线标准。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0981"
+    },
+    {
+      "a": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 1,
+        "clarity": 2,
+        "actionability": 1
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B正确引用《民法典》第135条和第469条，明确回答仓储合同无需必须书面形式，且详细阐述例外情形与实务建议，符合所有评分维度要求；旧版A完全缺失实质内容，仅提示证据不足，存在严重缺陷。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0187"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 3,
+        "citation_fidelity": 5,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在核心定义、构成要件和刑罚区别上更全面准确，引用法条规范且未混入无关案例，结构清晰便于理解，但引用指导案例27号（与抢夺无关）导致引用忠实度扣分；旧版A虽引用法条完整但错误将盗窃携带凶器情形归入抢劫罪，且未区分抢夺致人重伤的特殊处理，核心概念表述模糊。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1103"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B正确引用《保险法》第十九条和《安全生产法》第一百零六条，论证全面且引用指导案例，准确性、完整性、清晰度和可操作性均优于旧版A；旧版A错误引用司法解释第二条且遗漏关键法律依据，存在明显缺陷。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0323"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在结构、完整性和实用性上优于旧版A，尤其在引用法条的准确性和例外情形的覆盖上表现更优。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0503"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B全面覆盖债务继承的法律依据、条件及例外情形，引用法条准确且完整，结构清晰；旧版A遗漏关键要点如遗产价值上限、放弃继承条件及清偿顺序，引用条文不全。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1171"
+    },
+    {
+      "a": {
+        "accuracy": 4,
+        "completeness": 3,
+        "citation_fidelity": 5,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "新版B在accuracy、completeness、citation_fidelity、clarity和actionability维度均优于旧版A，尤其在引用法条完整性、例外情形分析深度、实务操作指引清晰度及行动建议实用性方面表现更优。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1316"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在引用法条完整性、内容全面性和实用性方面优于旧版A，尤其在补充关键例外情形和提供具体维权步骤上表现更优。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0359"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 1,
+        "clarity": 2,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "新版B准确命中核心法条并明确回答起诉对象，结构清晰、要素完整；旧版A未命中关键法条且未回答核心问题，存在严重缺陷。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0871"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "新版B全面覆盖产品质量监督检查制度的核心规定，引用法条准确且完整，结构清晰并包含实务要点，优于旧版A的简略表述与关键内容缺失。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0071"
+    },
+    {
+      "a": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 5,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "b": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 5,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "winner": "tie",
+      "comment": "两版均未提供实质性答复内容，未引用《民法典》第一千零三十三条等关键法条，accuracy与completeness均为最低分，但均未引用旧法名称或无关案例，citation_fidelity无额外扣分。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0137"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B更全面准确地覆盖了核心法律条款及例外情形，结构清晰且包含实务操作指引；旧版A存在关键条款遗漏与冗余表述。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1306"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 5,
+        "clarity": 2,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 2,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在结构完整性和实用性建议上得分更高，但未直接引用民法典第八条导致准确性扣分；旧版A引用法条准确但未命中核心条款。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0669"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 2,
+        "clarity": 2,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 2,
+        "clarity": 2,
+        "actionability": 2
+      },
+      "winner": "tie",
+      "comment": "两版均未明确引用《民法典》第763条核心条款，且缺乏对融资租赁租金应收账款保理审查义务的实质性分析，均未命中参考法条核心内容，故评分持平。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0251"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在准确性、完整性和清晰度上表现更优，完整引用了商标法第八条并补充了第五十六条，但因引用了不在系统来源清单的第五十六条扣分。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0498"
+    },
+    {
+      "a": {
+        "accuracy": 4,
+        "completeness": 3,
+        "citation_fidelity": 5,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在accuracy、completeness、clarity和actionability维度均优于旧版A，尤其在内容全面性、结构清晰度和实务建议方面表现更优。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0760"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 5,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "新版B全面覆盖问题三问，精准引用法条并分类详实，结构清晰；旧版A仅列法条未展开分类，核心要素缺失。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1337"
+    },
+    {
+      "a": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "b": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "winner": "A",
+      "comment": "新版B未提供实质性答复内容，仅标注source_only模式，存在严重缺陷；旧版A引用了正确法源但存在重复回答、未明确区分适用范围等瑕疵，整体质量优于B。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1526"
+    },
+    {
+      "a": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 1,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "新版B全面准确引用法条并深入分析适用范围，结构清晰、建议实用；旧版A仅引用法条无实质性分析，存在严重缺陷。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1534"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 1,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 5,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B全面覆盖了不可抗力与情势变更的法律分析，引用民法典核心条款准确，维权步骤清晰；旧版A引用了已被废止的旧法名称，且遗漏退款成立条件，准确性与完整性不足。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1488"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B更全面准确地引用了《民法典》第1198条及最高法司法解释第七条，清晰区分了直接责任与补充责任，结构化呈现要件与例外，行动建议具体可操作；旧版A存在引用冗余（如第1183条）、关键例外未覆盖（第三人责任）及表述模糊问题。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0834"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在accuracy、completeness、citation_fidelity、clarity和actionability维度均优于旧版A，尤其在引用更全面的法条（新增第十九条）、结构化呈现法律后果与救济方案、提供具体维权步骤等方面表现突出，而旧版A存在关键条款（免责条款效力）遗漏及表述不够系统化的问题。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0316"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B全面覆盖了疫情作为不可抗力的例外情形、证据要求及实务要点，引用司法解释完善了法律适用，而旧版A仅提及双倍工资规则，遗漏关键例外情形及例外条件下的责任免除逻辑，导致法律适用不完整。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0366"
+    },
+    {
+      "a": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 2,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在actionability维度表现更优，提供具体证据清单和救济路径；但存在未引用系统来源清单中条文（第九百零二条）及赔偿计算示例错误等瑕疵。旧版A在accuracy维度更全面，但未明确提及交付要件。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0255"
+    },
+    {
+      "a": {
+        "accuracy": 4,
+        "completeness": 3,
+        "citation_fidelity": 5,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "新版B在准确性、完整性、引用准确性、清晰度和行动性上均优于旧版A，尤其在结构化呈现、实务要点和风险提示方面表现突出，而旧版A虽准确但缺乏深度和实用性。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1266"
+    },
+    {
+      "a": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 1,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "新版B全面覆盖了法人、非法人组织简称的法律保护要点，准确引用《民法典》第1013条及《反不正当竞争法》相关规定，结合指导案例和实务分析，结构清晰、要素完整且具有可操作性；而旧版A仅为空白答复，未体现任何实质性法律分析。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0109"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 1,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B全面覆盖法律依据、构成要件与例外，并精准引用系统来源清单中的条文，结构清晰且具备实务指导性；旧版A仅含空壳提示，未提供实质性法律分析与引用，核心维度存在严重缺失。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0042"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 2,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "winner": "B",
+      "comment": "新版B在引用更多现行有效法律条文和提供更全面分析方面表现较好，但存在未明确标注具体法条内容、分析逻辑不够严谨的问题，导致准确性扣分；旧版A虽简略但避免了上述缺陷。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0867"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "b": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "winner": "tie",
+      "comment": "两版回复均未准确引用或解释著作权法第四十二条，A错误引用第五十九条且遗漏法定许可等关键条件，B完全缺失实质性内容，均未满足准确性、完整性及引用忠实度要求。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1276"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在准确性、完整性、引用忠实度、清晰度和可操作性上均优于旧版A，尤其在完整覆盖法律条款例外情形、结构清晰度及提供具体维权步骤方面表现突出。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1294"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 5,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在引用准确性上完全符合《民法典》规定，未引用废止法律；内容更全面，结构清晰，实务建议更具操作性，得分更高。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1539"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "b": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "winner": "tie",
+      "comment": "两版均未引用参考法条核心条款，且无正文答复导致 clarity 与 actionability 评分较低，故判定为平局。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0975"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 2,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "新版B全面覆盖了违约责任类型，引用准确且结构清晰，提供实务指导；旧版A遗漏关键条款（如危险物告知）并存在主体错误，准确性与完整性显著不足。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0204"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在法律引用、分析深度和维权步骤上更为全面，准确引用旅游法相关条款并结合消费者权益保护法，而旧版A虽引用旅游法但未明确处理核心问题（如服务是否构成合同内容），且未引用民法典相关条款，导致分析不够完整。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1457"
+    },
+    {
+      "a": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 1,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在法律依据引用、内容完整性、逻辑清晰度及行动建议方面全面超越旧版A，尤其在精准引用核心法条与实务操作指引上表现突出。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0965"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 1,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "winner": "A",
+      "comment": "新版B完全未引用法条且混入无关内容，严重违反扣分红线；旧版A虽存在拆分法条和引用不当问题，但整体更完整。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0355"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 2,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "winner": "B",
+      "comment": "新版B虽无正文但引用法条准确，旧版A存在引用无关法条及未覆盖关键构成要件问题。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1393"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 5,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "新版B在引用法条和覆盖救济途径方面更全面，结构清晰，实务建议实用；旧版A虽引用正确但遗漏关键例外情形及表述略显简略。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0763"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "winner": "B",
+      "comment": "新版B在accuracy、completeness和citation_fidelity维度得分更高，因其更准确引用《民法典》第三百零二条并结合指导案例分析，而旧版A引用的条例与二次供水费用无直接关联且未命中核心法条。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0222"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 4,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "winner": "tie",
+      "comment": "新版B因无实质内容导致所有维度评分极低，旧版A虽引用正确法条但遗漏关键比较维度，双方均存在严重缺陷，故判定为平局。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1379"
+    },
+    {
+      "a": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "tie",
+      "comment": "新版B在accuracy、completeness、clarity和actionability维度得分均为4分，但因引用了系统来源清单外的指导案例，citation_fidelity扣1分至3分；旧版A在accuracy、completeness、citation_fidelity、clarity和actionability维度均为4分，未发现明显缺陷。两版得分差异主要源于B的额外案例引用，故判定为平局。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0253"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在引用《民法典》第1229条和第1236条时准确命中参考法条，结构清晰，但混入指导案例257号、258号（扣1分），引用未在系统清单中的《生态环境法典》第1065条、第1058条（扣1分），整体优于旧版A的错误引用和缺失核心条款。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1538"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在准确性、完整性、引用忠实度、清晰度和行动性上均优于旧版A，尤其在全面覆盖罪数关系、细化构成要件及提供具体证据补充建议方面表现突出。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1417"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在全面性、清晰度和实用性方面表现更优，准确引用核心法条并完整覆盖三个争点，尤其在本金认定规则和实务建议上优于旧版A的碎片化表述。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0955"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 2,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B引用了正确的法条（第三百一十七条、第一百二十一条），全面回答了问题，而旧版A仅引用第八百八十九条，遗漏了关键条款，导致准确性、完整性、引用忠实度、清晰度和可操作性均显著不足。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0276"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在引用法条和结构上更全面准确，尤其在核心条款引用和例外情形分析方面表现更优，而旧版A存在引用消防法不当及关键条款遗漏的问题。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1128"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 1,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B准确引用旅游法相关条款，覆盖核心权利，结构清晰；旧版A错误引用消费者权益保护法，遗漏旅游法关键条款，存在法律适用错误。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0811"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在法律引用准确性、完整性、清晰度和可操作性上表现更优，正确区分宅基地使用权与土地承包经营权，引用了关键法条并提供了实务要点；旧版A存在概念混淆，未直接回应核心问题。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0577"
+    },
+    {
+      "a": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 1,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "新版B全面准确引用《反不正当竞争法》及相关指导案例，清晰阐述法律要件与实务要点，可操作性极强；旧版A仅含模糊结论无实质性分析，存在严重缺陷。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0106"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B全面覆盖了商标注册标识的条件，引用法条准确且完整，结构清晰，具有较高实务指导性；旧版A存在关键条款遗漏，引用完整性不足，且内容重复。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0492"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "新版B在引用法条全面性、分析深度和实用性建议方面显著优于旧版A，尤其在引用《民法典》第三百七十二条（地役权定义条款）和结合司法实践分析上表现突出，而旧版A存在关键条款引用缺失和核心条件分析不足的问题。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0549"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在法律依据引用、问题分析和救济路径方面更为精准和全面，结构清晰，用户友好度高；旧版A存在引用冗余、结论重复及遗漏关键救济措施的问题。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1002"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 2,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B引用《民法典》条款更符合现行法律体系，对责任主体的分析更全面，但未在正文使用系统来源清单中的指导案例65号，导致引用忠实度扣分。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0217"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 4,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "新版B准确引用《民法典》第九百一十三条，完整覆盖处置权与通知义务，结构清晰、实务建议详实；旧版A错误引用第九百一十二条回答处置问题，核心条款引用偏差导致accuracy/completeness严重不足，且未明确处置权内容。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0174"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 5,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在准确性、完整性和可操作性上得分更高，但引用了未在系统来源清单中的条文导致引用忠实度扣分；旧版A引用的条文均在清单中，但未涉及民法典核心条款，整体表现较弱。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1116"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 2,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "winner": "tie",
+      "comment": "新版B未引用核心法条，但未出现引用错误；旧版A引用错误条款且遗漏关键免责情形，双方均未完整回应不可抗力核心问题。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0193"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B准确引用《劳动法》第二十六条并完整列举三种无过失解除情形，结构清晰、维权指引详实，得分更高；旧版A存在引用过时法条、条款割裂及未列明适用情形等缺陷。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0439"
+    },
+    {
+      "a": {
+        "accuracy": 4,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "winner": "B",
+      "comment": "新版B在准确性、完整性、引用忠实度、清晰度和可操作性上均优于旧版A，尤其在详细阐述例外情形和提供实务建议方面表现更优。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0714"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "winner": "B",
+      "comment": "新版B在结构清晰度和可操作性方面表现更优，但两版均未明确引用承租人独立诉讼资格的核心法条，新版B对行政诉讼与民事诉讼区分的分析更为准确，但未命中关键例外情形。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0671"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 5,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 3,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "winner": "A",
+      "comment": "新版B完全缺失法律分析与行动指引，退回至最低标准；旧版A虽未直接回应气味污染核心问题，但引用了相关法律框架，整体优于新版B的空白回复。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L1120"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "新版B在引用法条和指导案例方面更全面，结构清晰，内容完整，实务建议更具操作性，整体质量优于旧版A。",
+      "graded_by": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "id": "L0806"
+    }
+  ]
+}

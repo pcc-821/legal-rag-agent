@@ -1,0 +1,6 @@
+{"id":"civil-penalty","question":"只依据《民法典》第五百八十五条第二款说明约定违约金过分高于损失时可否请求调整，给出该条定位。","expected_mode":"answer","expected_sources":["第五百八十五条第二款"],"expected_clarifications":0}
+{"id":"labor-resign","question":"仅按《劳动合同法》第三十七条说明劳动者在试用期内的辞职通知期限，并引用该条。","expected_mode":"answer","expected_sources":["第三十七条"],"expected_clarifications":0}
+{"id":"labor-case","question":"请仅介绍指导性案例239号关于主播劳动关系认定的裁判要点。","expected_mode":"answer","expected_sources":["指导性案例239号 · 裁判要点摘要"],"expected_clarifications":0}
+{"id":"rental-deposit","question":"只看我选中的虚构租赁合同。乙方当日交的押金是多少钱？只回答合同文本，不分析效力。","contracts":["pilot-rental"],"expected_mode":"answer","expected_sources":["第三条 押金与租金"],"expected_clarifications":0}
+{"id":"employment-wage","question":"只看所选虚构劳动合同的文本，约定的工资金额和发薪日是什么？","contracts":["pilot-employment"],"expected_mode":"answer","expected_sources":["第三条 劳动报酬"],"expected_clarifications":0}
+{"id":"foreign-only","question":"请只依据美国加州法说明房屋租赁合同是否有效。","expected_mode":"source_only","expected_clarifications":0}

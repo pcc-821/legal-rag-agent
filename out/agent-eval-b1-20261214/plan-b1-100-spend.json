@@ -1,0 +1,54 @@
+{
+  "runs": [
+    {
+      "ts": "2026-12-14T14:34:51",
+      "stage": "eval_limit_10",
+      "pending_attempted": 10,
+      "ok_total": 10,
+      "balance_before_cny": 24.43,
+      "balance_after_cny": 24.43,
+      "batch_spend_cny": 0.0
+    },
+    {
+      "ts": "2026-12-14T14:38:22",
+      "stage": "eval_limit_10",
+      "pending_attempted": 3,
+      "ok_total": 10,
+      "balance_before_cny": 24.13,
+      "balance_after_cny": 24.13,
+      "batch_spend_cny": 0.0
+    },
+    {
+      "ts": "2026-12-14T14:53:32",
+      "stage": "eval_limit_100",
+      "pending_attempted": 90,
+      "ok_total": 100,
+      "balance_before_cny": 24.13,
+      "balance_after_cny": 19.36,
+      "batch_spend_cny": 4.77
+    },
+    {
+      "ts": "2026-12-14T14:55:51",
+      "stage": "eval_limit_100",
+      "pending_attempted": 1,
+      "ok_total": 100,
+      "balance_before_cny": 18.96,
+      "balance_after_cny": 18.71,
+      "batch_spend_cny": 0.25
+    },
+    {
+      "ts": "2026-12-14T14:57:15",
+      "stage": "blind_grading_plan_a_vs_b1",
+      "pending_attempted": 100,
+      "ok_total": 100,
+      "balance_before_cny": 18.64,
+      "balance_after_cny": 18.64,
+      "batch_spend_cny": 0.0
+    }
+  ],
+  "total_eval_spend_cny": 5.02,
+  "grading_spend_cny": 0.0,
+  "latest_balance_cny": 18.64,
+  "grading_balance_before_cny": 18.64,
+  "grading_balance_after_cny": 18.64
+}

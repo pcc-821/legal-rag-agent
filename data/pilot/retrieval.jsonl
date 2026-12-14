@@ -1,0 +1,14 @@
+{"id":"civil-penalty-exact","query":"约定的违约金过高时能减少吗？","kind":"statute","exact_ref":"民法典第585条","expect":[["pilot-civil-contract","第五百八十五条第二款"]]}
+{"id":"civil-notice","query":"依法主张解除合同，通知什么时候生效？","kind":"statute","expect":[["pilot-civil-contract","第五百六十五条第一款（节选）"]]}
+{"id":"civil-remedy","query":"请查民法典违约责任继续履行和赔偿损失的条款","kind":"statute","exact_ref":"民法典第577条","expect":[["civil-code-sample","第五百七十七条"]]}
+{"id":"labor-sign-period","query":"入职后多长时间要订立书面劳动合同？","kind":"statute","expect":[["pilot-labor-contract-law","第十条第二款"]]}
+{"id":"labor-resign","query":"试用期辞职要提前几天通知用人单位？","kind":"statute","expect":[["pilot-labor-contract-law","第三十七条"]]}
+{"id":"labor-severance","query":"经济补偿如何按工作年限计算？","kind":"statute","exact_ref":"劳动合同法第47条","expect":[["pilot-labor-contract-law","第四十七条第一款"]]}
+{"id":"labor-arbitration","query":"劳动关系终止后拖欠工资申请仲裁的时效","kind":"statute","exact_ref":"拖欠劳动报酬仲裁时效","expect":[["pilot-labor-arbitration","第二十七条第四款"]]}
+{"id":"labor-case-179","query":"合作经营的书面协议已含劳动报酬和期限，查指导案例179号二倍工资裁判要点","kind":"case","exact_ref":"指导案例179号","expect":[["pilot-case-179","指导案例179号 · 裁判要点摘要"]]}
+{"id":"delivery-case-237","query":"送菜平台外包骑手受到调度与工作规则管理，如何判断劳动关系","kind":"case","exact_ref":"指导性案例237号裁判要点","expect":[["pilot-case-237","指导性案例237号 · 裁判要点摘要"]]}
+{"id":"streamer-case-239","query":"主播经纪合同，收益分成有较强议价权与劳动关系","kind":"case","expect":[["pilot-case-239","指导性案例239号 · 裁判要点摘要"]]}
+{"id":"rental-deposit","query":"租赁合同约定的押金与租金金额是多少","kind":"contract","contracts":["pilot-rental"],"expect":[["pilot-rental","第三条 押金与租金"]]}
+{"id":"rental-notice","query":"租赁合同提前退租的书面通知期限","kind":"contract","contracts":["pilot-rental"],"expect":[["pilot-rental","第四条 提前终止"]]}
+{"id":"employment-wage","query":"软件测试岗位上月工资在几号支付","kind":"contract","contracts":["pilot-employment"],"expect":[["pilot-employment","第三条 劳动报酬"]]}
+{"id":"employment-scope","query":"办公设备押金和软件测试岗位工资","kind":"contract","contracts":["pilot-employment"],"exclude_documents":["pilot-rental"],"expect":[["pilot-employment","第三条 劳动报酬"]]}

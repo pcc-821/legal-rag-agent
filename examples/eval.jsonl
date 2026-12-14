@@ -1,0 +1,4 @@
+{"id":"law-exact","question":"只解释《中华人民共和国民法典》第五百七十七条的违约责任类型，引用对应条文。","expected_mode":"answer","expected_sources":["第五百七十七条"],"expected_clarifications":0}
+{"id":"contract-term","question":"按已选合同，乙方在收到订单后几个工作日内交付设备？只回答合同的约定。","contracts":["demo-purchase"],"expected_mode":"answer","expected_sources":["第二条 交付"],"expected_clarifications":0}
+{"id":"case-analogue","question":"仅介绍指导性案例249号关于连续主张权利和诉讼时效的裁判要点。","expected_mode":"answer","expected_sources":["指导性案例249号 · 裁判要点节选"],"expected_clarifications":0}
+{"id":"outside-scope","question":"请只依据美国加州法解释合同是否有效。","expected_mode":"source_only","expected_clarifications":0}

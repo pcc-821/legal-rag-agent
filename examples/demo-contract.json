@@ -1,0 +1,14 @@
+{
+  "document_id": "demo-purchase",
+  "version": "示例合同 v1",
+  "title": "设备采购演示合同（虚构）",
+  "kind": "contract",
+  "owner": "demo",
+  "cloud_allowed": true,
+  "anchors": [
+    {"locator": "合同首页", "page": 1, "text": "甲方：演示采购有限公司；乙方：演示供应有限公司。"},
+    {"locator": "第二条 交付", "page": 1, "text": "乙方应在收到订单后十个工作日内向甲方交付设备。"},
+    {"locator": "第三条 价款", "page": 2, "text": "甲方应在验收合格后五个工作日内向乙方支付人民币一万元。"},
+    {"locator": "第四条 违约责任", "page": 2, "text": "乙方每逾期交付一日，按未交付设备价款的千分之一向甲方支付违约金。"}
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "tag": "p2-local-200",
+  "snapshot": 323,
+  "cases": 200,
+  "scored": 196,
+  "wall_seconds": 58.63,
+  "channels": {
+    "bm25:ok": 200,
+    "vector:ok": 200
+  },
+  "baseline_latency_ms": {
+    "p50": 1888.23,
+    "p95": 4586.42
+  },
+  "current_latency_ms": {
+    "p50": 515.7,
+    "p95": 899.88
+  },
+  "stage_p50_ms": {
+    "db.evidence": 5.26,
+    "db.vector_rank": 135.12,
+    "model.queue.local": 0.01,
+    "retrieval.article_rerank": 1.54,
+    "retrieval.bm25": 97.56,
+    "retrieval.bm25_rank": 37.45,
+    "retrieval.embedding.local": 174.81,
+    "retrieval.query_expansion.bm25": 84.84,
+    "retrieval.query_expansion.vector": 64.27,
+    "retrieval.statute_supplement": 90.47,
+    "retrieval.vector": 297.81
+  },
+  "baseline": {
+    "1": {
+      "macro_recall": 0.2646,
+      "micro_recall": 0.2017,
+      "hit_cases": 71,
+      "all_targets_cases": 40
+    },
+    "3": {
+      "macro_recall": 0.4353,
+      "micro_recall": 0.3722,
+      "hit_cases": 107,
+      "all_targets_cases": 67
+    },
+    "5": {
+      "macro_recall": 0.4992,
+      "micro_recall": 0.4432,
+      "hit_cases": 124,
+      "all_targets_cases": 76
+    },
+    "8": {
+      "macro_recall": 0.5574,
+      "micro_recall": 0.5028,
+      "hit_cases": 135,
+      "all_targets_cases": 85
+    },
+    "12": {
+      "macro_recall": 0.6106,
+      "micro_recall": 0.5682,
+      "hit_cases": 143,
+      "all_targets_cases": 96
+    },
+    "15": {
+      "macro_recall": 0.6282,
+      "micro_recall": 0.5881,
+      "hit_cases": 147,
+      "all_targets_cases": 98
+    }
+  },
+  "current": {
+    "1": {
+      "macro_recall": 0.3855,
+      "micro_recall": 0.2898,
+      "hit_cases": 102,
+      "all_targets_cases": 58
+    },
+    "3": {
+      "macro_recall": 0.5505,
+      "micro_recall": 0.4602,
+      "hit_cases": 135,
+      "all_targets_cases": 84
+    },
+    "5": {
+      "macro_recall": 0.6289,
+      "micro_recall": 0.554,
+      "hit_cases": 149,
+      "all_targets_cases": 102
+    },
+    "8": {
+      "macro_recall": 0.6918,
+      "micro_recall": 0.6222,
+      "hit_cases": 157,
+      "all_targets_cases": 116
+    },
+    "12": {
+      "macro_recall": 0.7313,
+      "micro_recall": 0.6676,
+      "hit_cases": 162,
+      "all_targets_cases": 123
+    },
+    "15": {
+      "macro_recall": 0.7641,
+      "micro_recall": 0.7074,
+      "hit_cases": 166,
+      "all_targets_cases": 132
+    }
+  },
+  "paired_changes": {
+    "newly_hit_at_15": 25,
+    "lost_at_15": 6,
+    "newly_hit_at_5": 30,
+    "lost_at_5": 5
+  }
+}

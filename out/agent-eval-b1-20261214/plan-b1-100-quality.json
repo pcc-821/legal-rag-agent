@@ -1,0 +1,2127 @@
+{
+  "n": 100,
+  "comparison": "Plan A (A, free) vs Plan B1+HyDE (B, paid)",
+  "evaluator": "deepseek:deepseek-chat (position-debiased blind A/B)",
+  "wins": {
+    "B": 92,
+    "tie": 2,
+    "A": 6
+  },
+  "avg_plan_a_A": {
+    "accuracy": 2.73,
+    "completeness": 2.49,
+    "citation_fidelity": 2.67,
+    "clarity": 3.33,
+    "actionability": 2.52
+  },
+  "avg_plan_b1_B": {
+    "accuracy": 4.12,
+    "completeness": 4.1,
+    "citation_fidelity": 3.87,
+    "clarity": 4.5,
+    "actionability": 4.13
+  },
+  "grading_spend_cny": 0.0,
+  "details": [
+    {
+      "id": "L0407",
+      "swapped": false,
+      "a": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "b": {
+        "accuracy": 3,
+        "completeness": 2,
+        "citation_fidelity": 4,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "winner": "A",
+      "comment": "方案X完整引用第八十二条并说明二倍工资及起算点，结构清晰、可操作；方案Y仅摘录条文，缺乏实质分析与实务指引，completeness和actionability明显不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0820",
+      "swapped": true,
+      "a": {
+        "accuracy": 4,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案X准确列齐第六十六条旅游者原因解除情形，并补充第六十七条不可抗力及第六十三条未成团情形，退款口径与程序义务分析完整；方案Y虽覆盖主要情形，但遗漏不可抗力解除情形，且将第六十三条置于核心结论首位，对参考法条核心条款的展开不如方案X充分。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1215",
+      "swapped": false,
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案Y准确结合网贷平台受让角色，完整覆盖金钱债权约定不得转让不得对抗第三人、通知效力及保证人规则，引用均在来源清单内；方案X未直接回应平台角色，遗漏金钱债权关键例外，且引用来源清单外的第五百四十七条及无关指导案例152号，citation_fidelity明显扣分。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0126",
+      "swapped": true,
+      "a": {
+        "accuracy": 4,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案X准确完整呈现第一千零二十五条公共利益前提与三项例外，并补充合理核实义务考量因素及第一千零二十八条更正删除请求权，实务指引充分；方案Y虽核心规则正确，但未展开合理核实义务判断标准，亦遗漏第一千零二十八条，完整性与可操作性略逊。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0948",
+      "swapped": false,
+      "a": {
+        "accuracy": 4,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案Y完整复述了第二十八条三种情形及四倍LPR上限、起算点与基准时点差异，并给出可操作的举证与分段计算提示；方案X虽引用条文正确，但表格将“未约定逾期利率”笼统归为参照LPR，遗漏了“约定了借期内利率但未约定逾期利率按借期内利率计算”这一关键分支的独立呈现，且未说明四倍上限仅适用于有约定情形，完整性与可操作性略逊。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1091",
+      "swapped": true,
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 5,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X准确区分累犯、数额减半与数罪并罚，完整覆盖前科对入罪门槛的影响并提示待核实事实；方案Y遗漏累犯构成条件，误将前科直接导向数额减半与并罚，且未分析累犯从重，准确性、完整性和可操作性明显不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0192",
+      "swapped": false,
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案Y准确围绕无单放货的违约认定，引用第八百九十六条、第九百一十五条等核心条款并区分违约与赔偿责任，逻辑清晰可操作；方案X未命中参考法条第五百七十七条，误用仓单出具、转交保管等无关条款，且未回应责任方式，准确性与完整性明显不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0307",
+      "swapped": true,
+      "a": {
+        "accuracy": 3,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案X准确引用保险法第十三条并涵盖附条件/附期限例外及民法典第四百九十条补强规则，实务建议具体；方案Y遗漏附条件/附期限例外，误称未出单可能影响合同成立或有效性，且未引用民法典第四百九十条核心规则，完整性与准确性不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0125",
+      "swapped": false,
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案Y直接回应“可以告谁”，区分媒体、作者、网络用户与平台并给出共同被诉与通知后追加平台的实务路径，结构清晰可操作；方案X虽引第一千零二十五条，但被告范围表述笼统，未明确作者与媒体分别或共同被诉及职务作品区别，且混入英雄烈士等无关内容，针对性不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1062",
+      "swapped": true,
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案X准确区分孳息收取权与所有权，完整呈现第四百五十二条先充抵收取费用及剩余抵充债权的规则，实务提示具体可操作；方案Y误称孳息归留置权人所有，混淆天然孳息与法定孳息举例，且未说明剩余孳息处理，存在明显法律错误与遗漏。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1422",
+      "swapped": false,
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "winner": "B",
+      "comment": "方案X错误援引《民法典》第三百五十四条（建设用地使用权转让规则）作为房屋赠与必须书面的依据，且断言履行主要义务不适用于不动产赠与，属明显法律错误；方案Y正确以形式自由为原则，并诚实标注房屋赠与特别形式规定的缺口，但未结合《城市房地产管理法》第四十一条分析房地产转让（含赠与）的书面形式要求，完整性略逊。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0450",
+      "swapped": true,
+      "a": {
+        "accuracy": 4,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X准确说明不构成医疗事故仍可依医疗过错追责，并系统覆盖构成要件、过错推定、免责、举证与原因力，结构清晰可操作；方案Y结论正确但分析较简略，未充分展开免责与举证分配，且表格中“未违反诊疗规范”作为构成要件表述欠严谨。两方案均未涉及医疗合同违约路径，但方案X整体更完整、可操作。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0264",
+      "swapped": false,
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案Y准确命中民法典第八百九十五条并正确指出该条仅设禁止义务、赔偿需结合第八百九十七条毁损灭失要件，未虚构“一律支付报酬”结论，分析严谨且可操作；方案X虽引用正确条文，但将法律后果直接扩大为赔偿责任，未区分违约与赔偿路径，且未提示条文自身不直接支持赔偿结论，存在过度推论。方案Y引用第八百九十七条虽未在参考法条标注中列明，但属系统已附来源清单，不构成扣分红线，仅因超出标注范围略扣citation_fidelity。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0396",
+      "swapped": true,
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 2,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案X准确拆解欺诈无效的双重要件（与劳动合同直接相关+违背真实意思），并提示仲裁/法院确认、举证责任及例外边界，引用均在来源清单内；方案Y虽结论方向正确，但未充分展开关联性与真实意思要件，且引用《劳动法》第十八条（旧法）及第四十七条、第九十七条等与无效认定关联薄弱或未在清单中的条文，并误称第三十九条第五款，citation_fidelity与accuracy扣分明显。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1069",
+      "swapped": false,
+      "a": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案Y准确覆盖第四百五十七条两种情形并补充担保物权一般规则，还提示“须接受”及短暂丧失占有等易混淆点，实务性更强；方案X虽完整但分析较浅，且未提示接受要件等细节。方案Y引用海商法船舶留置权规则略超参考范围，citation_fidelity略扣。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1035",
+      "swapped": true,
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X对法定留置与约定设质、成立要件、实现程序及顺位差异的梳理更准确完整，且正确将同一法律关系要求归于留置权；方案Y表格中把同一法律关系错置于质押项下、权利实现与优先性表述笼统，并存在来源标注与正文引用不完全对应的问题，整体略逊。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0128",
+      "swapped": false,
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 2,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案Y准确引用第1025条并展开第1026条合理核实义务六要素，区分公共利益前提与例外，结构清晰可操作；方案X虽引第1025条但未展开核实义务核心，且正文出现来源清单外的[4][10]编号，引用失范。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0997",
+      "swapped": true,
+      "a": {
+        "accuracy": 3,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 3,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X准确区分房屋质量保修责任与物业服务合同义务，明确答复一般不能拒交物业费，并给出证据固定与向建设单位主张的实操路径，但未直接引用参考法条第六百一十七条、第四百六十五条，且来源清单含未在正文标注的条文编号；方案Y仅围绕第九百四十四条展开，遗漏房屋质量保修责任及漏水责任主体区分，对能否停缴的答复不够完整，且存在‘影响水电’等表述不严谨。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0122",
+      "swapped": false,
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案Y准确引用民法典第1024条及指导案例143号，明确构成要件与待核实事实，逻辑清晰；方案X虽命中核心条款，但第一段直接认定侵权、第二段才提示社会评价降低，且混入刑法侮辱罪、寻衅滋事罪等无关内容，引用来源编号与正文对应混乱，citation_fidelity与accuracy扣分明显。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0188",
+      "swapped": true,
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 1,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X围绕反驳证据证明标准、鉴定材料质证与依据不足重新鉴定展开，逻辑清晰且可操作；方案Y误引建设工程施工合同及行政诉讼证据规定等无关法条，未命中参考法条核心条款，论证与个案问题脱节，准确性与引用忠实度明显不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0207",
+      "swapped": false,
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 2,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案Y准确覆盖供电、供热、供气及参照适用规则，结构清晰、抗辩与取证建议可操作；方案X虽提及供热供气但分析偏重供电，且引用了来源清单外的电力法第二十八条、第六十四条等条文编号，引用忠实度扣分。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0272",
+      "swapped": true,
+      "a": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案X准确识别消费保管合同的核心为货币或可替代物按同种类、品质、数量返还，并正确引用第九百零一条及一般保管规则，仅个别来源编号未在清单中逐项对应；方案Y将消费保管误解为购物、就餐、住宿等消费场景的寄存服务，完全遗漏可替代物返还的核心定义，且未命中第九百零一条，属根本性法律定性错误。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0681",
+      "swapped": false,
+      "a": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案Y准确指出第七百七十一条为示范性条款、缺失不导致无效，并逐项覆盖标的、数量、质量、报酬、承揽方式、材料提供、履行期限、验收标准和方法，还补充保密、知识产权等实务建议；方案X虽逐项列出但将条款缺失后果表述为“可能导致合同无效”存在法律偏差，且实务建议较笼统。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0482",
+      "swapped": true,
+      "a": {
+        "accuracy": 3,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案X准确区分普通合伙对外/对内转让、有限合伙对外转让及民事合伙规则，完整覆盖一致同意、优先购买权、通知义务与变更登记，并提示待核实事项；方案Y遗漏有限合伙第七十三条与民法典第九百七十四条，未区分合伙类型，且正文引用第二十四条却未列入来源清单，citation_fidelity与completeness明显不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0055",
+      "swapped": false,
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案Y准确引用第186条并清晰区分侵权与违约路径、举证与主体差异，实务指引更完整；方案X虽引用第186条，但构成要件表述笼统、违约责任分析薄弱，且引用来源编号与清单对应不够严谨。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1124",
+      "swapped": true,
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案X准确命中《民法典》第291条相邻必要通行核心要件，围绕“车行必要性”与“替代路线”展开要件化分析，并正确引用288、296条及诉讼请求依据，结构清晰、步骤可操作；方案Y虽引用291条，但结论“您有权通过另一条路开车出行”过于绝对，未充分展开车行必要性与替代路线核验，且将诉讼时效三年错误标注为相邻关系依据[1]，引用与论证存在瑕疵，故方案X更优。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1456",
+      "swapped": false,
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 2,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案Y准确引用《民法典》第八百二十条及《民用航空法》第一百三十二条、第一百五十四条，明确区分取消原因、免责举证责任及赔偿范围，并提示指导案例51号仅具参照意义；方案X虽结构清晰，但引用已废止的《合同法》名称（第八百二十条实为《民法典》条文），且对不可抗力免责与告知义务的衔接分析较粗，citation_fidelity与accuracy扣分明显。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0085",
+      "swapped": true,
+      "a": {
+        "accuracy": 3,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案X准确援引民法典第九百九十四条、精神损害赔偿解释第三条及殡葬管理条例火化确认书程序，覆盖遗体人格利益、请求权主体、行政责任与例外边界，可操作性强；方案Y仅重复两条法条，遗漏火化确认书程序、行政责任及第一千一百八十三条，且对传染病等例外表述含糊，完整性、准确性与行动性明显不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0152",
+      "swapped": false,
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案Y准确区分了人身自由未被第九百九十条第一款单列为具体人格权、而作为第二款其他人格权益保护，并正确引用第一千零一十一条、第一千零三条，请求权基础与实务建议清晰；方案X虽结论方向正确，但表述含混，未点明第九百九十条第二款的概括保护定位，且引用第一百零九条超出参考法条标注，准确性与完整性略逊。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1468",
+      "swapped": true,
+      "a": {
+        "accuracy": 2,
+        "completeness": 3,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 4,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X准确区分邮政普遍服务与快递服务，正确指出未保价不当然适用三倍资费限额，并围绕民法典第八百三十二条展开归责与举证分析；方案Y错误将邮政法第四十七条三倍资费限额直接套用于快递，且将丢失定性为侵权责任，存在明显法律适用错误，虽提及诉讼路径但整体准确性不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0859",
+      "swapped": false,
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 5,
+        "citation_fidelity": 3,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案Y准确区分无效与不成为合同内容并完整列出第四百九十七条无效情形，实务可操作性强；但引用指导案例64号属混入无关案例，citation_fidelity应扣分。方案X虽列条文，但表格将未履行提示说明义务错误对应为条款无效，混淆法律后果，且未充分展开无效情形，准确性不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0001",
+      "swapped": true,
+      "a": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案X完整呈现第五十六条个人经营、家庭经营、无法区分三分支及夫妻共同债务规则，并补充分别财产制例外与举证责任，层次清晰、可操作性强；方案Y虽覆盖核心法条，但未涉及分别财产制例外，实务指引相对简略。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0813",
+      "swapped": false,
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案Y准确围绕第二十八条五项条件展开并补充注册资本、许可程序及出境/网络经营例外，结构清晰、可操作性强；方案X虽列出五项条件，但正文偏重安全义务，且引用《旅行社条例》第六条未在来源清单中，存在引用瑕疵。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0840",
+      "swapped": true,
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案X准确覆盖委托条件、书面同意、资质、费用、信息披露及责任承担，引用规范且实务提示充分；方案Y遗漏书面同意、合同副本、地接社信息载明及违法后果等关键点，且存在“委托无效”“连带责任”等表述不严谨，整体明显逊于方案X。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0488",
+      "swapped": false,
+      "a": {
+        "accuracy": 3,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案Y准确命中合伙企业法第六条“由合伙人分别缴纳所得税”的核心规则，并区分法人/自然人合伙人税种差异，引用来源均在清单内；方案X仅依据企业所得税法第一条得出不缴企业所得税，遗漏第六条及合伙人税种区分，且误称由合伙人缴纳个人所得税，准确性、完整性和可操作性均逊于方案Y。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1529",
+      "swapped": true,
+      "a": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 1,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 3,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X围绕可撤销合同、撤销权除斥期间及刑民责任分离展开实质分析，结构清晰可操作，但引用民间借贷司法解释未说明对持牌金融机构的适用限制，且未直接命中参考法条第四百六十五条，citation_fidelity与accuracy略有扣分；方案Y为source_only空回复，无实质法律分析，各维度显著落后。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1304",
+      "swapped": false,
+      "a": {
+        "accuracy": 4,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X准确命中民法典第753条并给出解除权与维权步骤，但分析较单薄，未区分融资租赁与一般租赁、未涉及善意取得及损失赔偿范围等关键例外；方案Y对第753条核心要件把握准确，并补充一般租赁路径、无权处分与善意取得、损失赔偿范围等，完整性与可操作性更强，但引用了来源清单外的具体条文编号（如第三百一十一条、第十四条等）且部分条文与争点关联度有限，citation_fidelity应扣分。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1212",
+      "swapped": true,
+      "a": {
+        "accuracy": 3,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X准确区分自然人借款实践性与平台订单成立规则，覆盖到账、订单成功及格式条款例外，结构清晰可操作；方案Y仅重复转账到账规则，未针对平台撮合模式展开，遗漏订单成立与格式条款无效等关键规则，完整性明显不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1003",
+      "swapped": false,
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 2,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案Y准确区分规划车位与共有场地车位，结合权属与业主共同决定程序给出合法与否的分支判断，并正确引用《民法典》第275条及司法解释第14条；方案X虽提及权属区分，但未结合业主授权程序充分论证，且来源清单混入无关指导案例256号，引用准确性不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0981",
+      "swapped": true,
+      "a": {
+        "accuracy": 3,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案X准确命中第五百四十五条与第五百四十六条，完整说明通知效力、金钱债权约定禁转不得对抗第三人及保证人通知等关键例外，实务可操作性强；方案Y遗漏第五百四十六条通知规则，且误称约定禁转时转让无效，与金钱债权不得对抗第三人的规则相悖，并混入无关指导案例152号，故方案X胜出。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0187",
+      "swapped": false,
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案Y准确援引仓储合同成立的核心条款（第905条）及合同形式规则，并补充意定形式与履行补正等例外，论证完整可操作；方案X仅泛引总则形式条款，未命中仓储合同专门规定，且对'特定形式'法律后果表述含糊，准确性与完整性明显逊色。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1103",
+      "swapped": true,
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X虽仍将盗窃绝对化为秘密窃取、未充分展开对物强力与人身危险，但整体框架完整、法条引用基本准确；方案Y存在多处硬伤：将携带凶器抢夺的构成要件误写为“以暴力或以暴力相威胁”、将“抢夺致人重伤或自杀”错误归入严重情节、把欺骗手段混入盗窃与抢夺的区分标准，且引用来源与正文条文编号对应混乱，准确性与引证忠实度明显不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0323",
+      "swapped": false,
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 1,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "winner": "A",
+      "comment": "方案X虽引用保险法第十九条并给出结论，但将提示规则概括为当然有效、漏掉宽泛免责是否侵犯受益人主要权利的判断，且混入无关指导案例74号；方案Y为source_only空回复，无实质法律分析，故X胜出。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0503",
+      "swapped": true,
+      "a": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案X准确区分第十条绝对禁用与第十一条相对禁注，完整覆盖地名限制及例外、已注册地名继续有效、使用获得显著性例外，并给出实务风险提示；方案Y虽引用条文完整，但表格将外国国家标志等例外情形法律后果表述为“不得注册”而非“不得使用”，且未明确区分禁用与禁注的治愈空间，actionability略弱。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1171",
+      "swapped": false,
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 4,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案Y准确区分“债务不继承、以遗产为限清偿”，完整引用第一千一百六十一条含放弃继承例外，并正确呈现法定继承与遗嘱继承/遗赠并存时的清偿顺序及夫妻共同债务例外；方案X虽提及限额与放弃继承，但表格中“遗嘱继承人和受遗赠人按比例清偿”表述不准确，且未清晰呈现法定继承优先清偿的顺序，遗漏夫妻共同债务等关键例外，整体准确性与完整性弱于方案Y。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1316",
+      "swapped": true,
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案X准确回答三年时效并正确引用民法典第188条，起算点表述完整，实务建议具体可操作；方案Y虽结论正确，但将起算点误述为“首次主张权利的时间”，且“合同特别约定诉讼时效优先”存在误导，引用指导案例249号与融资租赁欠租场景关联性较弱，整体严谨性不及方案X。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0359",
+      "swapped": false,
+      "a": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案X准确引用第一千二百五十条并完整覆盖选择权与追偿权，但举证责任表述有偏差且维权路径含平台投诉等泛化内容；方案Y额外引用第一千二百四十五条阐明饲养人无过错责任及免责事由，责任分析更精准、赔偿项目与取证步骤更完整可操作，整体更优。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0871",
+      "swapped": true,
+      "a": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案X准确命中民法典第一千一百八十八条及诉讼主体依据，完整列明共同被告、监护人责任与赔偿顺位，并提示举证责任与证据固定，操作性强；方案Y虽结论正确，但未列明监护人减责举证、赔偿顺位细节，且证据清单标注“已保留”缺乏依据，完整性略逊。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0071",
+      "swapped": false,
+      "a": {
+        "accuracy": 3,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案Y较完整覆盖随机抽样、禁止重复抽查、合理取样与不得收费、十五日复检等同条核心内容，实务要点更充分；但方案Y引用了来源清单外的具体条文编号（如[4][5][6][7][9][10]）且混入生产许可证条例等外围内容，citation_fidelity应扣分；方案X遗漏多项同条关键规则，completeness明显不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0137",
+      "swapped": true,
+      "a": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 1,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X准确命中第一千零三十三条私密空间边界，按进入、窥视、同意及紧急避险等场景解释侵害与例外，并区分侵害认定与赔偿，结构清晰可操作；方案Y为source_only空回复，无实质法律分析，五项均显著失分。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1306",
+      "swapped": false,
+      "a": {
+        "accuracy": 3,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案Y准确区分违约解除、买卖合同瑕疵解除与意外毁损补偿三类情形，完整覆盖第七百五十五条承租人选择及已获赔偿限制、第七百五十六条折旧补偿分支，并提示重复受偿与择一请求，操作性强；方案X虽引用第七百五十五条但遗漏承租人选择要件、已获赔偿限制及第七百五十六条意外毁损补偿分支，且混入未在来源清单中的解释第十一条编号，完整性与准确性明显不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0669",
+      "swapped": true,
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X直接回应征收方不得单方否认已生效协议并拒不履行，援引行政协议司法解释及行政诉讼法第七十八条，救济路径与时效提示较完整；但正文引用了来源清单外的条文编号（如第二条、第七十八条等），citation_fidelity应扣分。方案Y虽结论正确，但未直接回答单方否认效力问题，且将合法变更解除与否认效力混同，部分条文引用超出清单，actionability与completeness略逊。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0251",
+      "swapped": false,
+      "a": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 1,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "b": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 1,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "winner": "tie",
+      "comment": "方案X与方案Y均为无实质法律分析的source_only空回复，未就保理人合理审查义务展开任何论述，也未引用或对照参考法条第七百六十三条，completeness与actionability显著不足，两者表现同样不合格，故平局。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0498",
+      "swapped": true,
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X准确命中商标法第八条并补充显著性、在先权利、禁用标志等要件，结构清晰、可操作性强；方案Y虽直接回答可申请，但误引第五十六条作为构成要件依据，且对显著性、禁用情形等核心审查要点分析不足，部分表述笼统。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0760",
+      "swapped": false,
+      "a": {
+        "accuracy": 4,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X准确命中第四百二十九条并直接回答交付时设立，但内容较单薄、实务展开有限；方案Y在核心结论基础上补充了占有要件、合同与设立区分及特殊质押规则，操作性与完整性更强，但引用了来源清单外的第二百二十四条、第四百二十五条等条文编号，且指导案例54号与动产质权设立问题关联度有限，citation_fidelity应扣分。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1337",
+      "swapped": true,
+      "a": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "winner": "A",
+      "comment": "方案Y准确引用第十二条六类可设定事项并回应类型划分，但未充分区分“可设定事项”与“具体许可行为”且例外边界表述空泛；方案X虽逻辑清晰，却遗漏核心法条第十二条，未完成类型划分与具体行为列举，完整性明显不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1526",
+      "swapped": false,
+      "a": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 1,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案X为source_only空回复，无实质法律分析，各维度均显著偏低；方案Y准确命中民间借贷司法解释第一条及批复核心排除规则，结论正确、结构清晰、可操作性强，仅引用编号[1][2]未直接标注来源清单中的具体条文编号，citation_fidelity略扣。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1534",
+      "swapped": true,
+      "a": {
+        "accuracy": 4,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X准确抓住第1236条“他人”要件并区分自身作业与第三人作业，路径与实务提示更完整；方案Y结论正确但分析较单薄，且第1244条赔偿限额与题设关联有限。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1488",
+      "swapped": false,
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案Y准确命中退票法定权利（民法典第八百二十条）并区分不可抗力免责与退票返还义务，直接回应“不退款能否成立”，可操作性强；但引用指导案例51号与本案国内航空旅客运输纠纷关联性较弱，且部分民航法条文未在参考法条标注中，citation_fidelity应扣分。方案X完全漏答“取消后不给退款能否成立”这一核心争点，未适用航空运输退票依据，反而大量讨论不可抗力与情势变更及精神损害赔偿等边缘问题，且引用条文未在参考法条标注中，准确性与完整性明显不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0834",
+      "swapped": true,
+      "a": {
+        "accuracy": 4,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 5,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案X完整覆盖责任主体、第三人补充责任、违约侵权竞合、赔偿项目及多元救济，实务可操作性强，但引用了来源清单外的具体条文编号（如民法典第1179条、第1198条及旅游法条文），citation_fidelity应扣分；方案Y紧扣参考法条、引用规范，但内容较单薄，遗漏违约侵权竞合、赔偿范围及投诉调解等救济路径，completeness与actionability明显不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0316",
+      "swapped": false,
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 1,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "winner": "A",
+      "comment": "方案X虽存在将免责条款未说明后果表述为“无效”而非“不产生效力”、误引第十九条及举证责任表述偏差等瑕疵，但基本命中保险法第十七条并给出可操作建议；方案Y为source_only空回复，无实质法律分析，五项均应显著低分。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0366",
+      "swapped": true,
+      "a": {
+        "accuracy": 3,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X准确区分订立与续订场景，完整覆盖不可抗力免责、举证责任、自动续延及二倍工资规则，结构清晰可操作；方案Y遗漏续订规则、自动续延及电子签约等关键情形，且表格将疫情直接等同于不可抗力，论证较单薄。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0255",
+      "swapped": false,
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案Y准确命中保管合同定义（第888条）、交付成立及例外（第890条）、有偿性及补充确定规则（第889条、第510条），并列出争点与举证责任，结构清晰；方案X遗漏第888条与第890条核心要件，未写交付成立及另有约定例外，且引用第902条偏离认定问题，准确性、完整性明显不足。方案Y引用第91条举证责任条文编号与来源清单略有出入，citation_fidelity略扣。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1266",
+      "swapped": true,
+      "a": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案X完整覆盖职务表演定义、人身性权利、约定优先与默认归单位、单位免费使用例外，并提示与作品著作权区分及实务风险；方案Y虽要点齐全，但未明确“约定不明归单位”的完整规则表述，且对“业务范围内免费使用”的边界分析略简，actionability稍弱。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0109",
+      "swapped": false,
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 2,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案Y准确命中《民法典》第1017条简称保护的核心要件（知名度+混淆）及反不正当竞争法路径，结构清晰、可操作性强；方案X遗漏第1017条这一关键条款，仅以第1013条名称权笼统带过，且正文引用“相关法律规定第2项”等模糊表述，未命中参考法条核心规则，citation_fidelity与accuracy明显逊色。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0042",
+      "swapped": true,
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X准确区分承包地所有权与承包经营权/经营权流转，命中《农村土地承包法》第四条及《民法典》第三百三十四条，并提示发包方同意例外与受让主体限制，结构清晰可操作；方案Y将承包地买卖一律认定无效，未区分处分对象与真实意思，且引用来源清单外的《土地管理法》及两高规定条文，遗漏关键例外，准确性与完整性明显不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0867",
+      "swapped": false,
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案Y准确命中家庭教育促进法第四十九条并区分不良行为与严重不良行为、按年龄分段给出处理路径，引用规范；方案X虽提及第四十九条但未展开训诫与责令接受家庭教育指导的条件，且混入寻衅滋事罪等无关内容、部分条文编号与来源清单不符，准确性与完整性明显不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1276",
+      "swapped": true,
+      "a": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 1,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X准确命中《著作权法》第四十二条法定许可、付酬及权利人声明等核心规则，并提示表演者许可与举证责任，结构清晰可操作；方案Y为source_only空回复，无实质法律分析，各维度显著失分。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1294",
+      "swapped": false,
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案Y准确区分了索赔原则上不影响付租与依赖技能/干预选择的例外，并引用第七百四十一条及司法解释细化干预认定与举证责任，结构清晰、可操作性强；方案X虽引用了第七百四十二条，但未充分展开例外情形，且臆断承租人与出卖人存在租赁合同，存在事实与法律定性瑕疵。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1539",
+      "swapped": true,
+      "a": {
+        "accuracy": 3,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案X准确围绕第1244条展开，完整说明全额赔偿原则、法定限额例外及故意或重大过失例外，并补充高度危险责任一般规则与航空运输限额示例，引用来源均在清单内；方案Y虽命中第1244条核心规则，但内容单薄，且将高空抛物、堆放物倒塌等误作高度危险责任限额示例，存在明显法律归类错误，实务指引不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0975",
+      "swapped": false,
+      "a": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 1,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "b": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 1,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "winner": "tie",
+      "comment": "方案X与方案Y均为无正文的source_only空回复，未对职业放贷人的定义及认定标准作任何实质法律分析，也未引用参考法条，均严重缺乏完整性与可操作性，故并列最差。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0204",
+      "swapped": true,
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X紧扣仓储合同，准确覆盖付费、逾期加收、危险品告知费用及催告提存等存货人违约责任，仅个别表述略欠精确；方案Y仅泛泛复述违约责任一般形式，未结合仓储合同特殊规则，且修理、重作、更换等责任形式对存货人违约场景适配性差，实质法律分析明显不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1457",
+      "swapped": false,
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X错误套用《旅游法》合同解除条款，未命中参考法条《民法典》第八百二十一条，且将题设已有服务承诺列为待证；方案Y准确援引第八百二十一条并围绕服务降标能否退票展开，仅存在少量未列明条文编号的瑕疵。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0965",
+      "swapped": true,
+      "a": {
+        "accuracy": 3,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X准确指出出借人须有担保物权或法定优先权方可优先受偿，并区分登记顺位、执行/破产主张等实务要点，但未命中参考法条第三百八十八条且混入指导案例171号、125号等无关案例，citation_fidelity扣分；方案Y虽引用拍卖规定第二十八条，但遗漏担保物权核心规则，表格中“另有约定即优先受偿”表述不严谨，且混入无关指导案例，准确性与完整性明显不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0355",
+      "swapped": false,
+      "a": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 1,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X为source_only空回复，无实质法律分析，五项均显著低于完整答复；方案Y完整命中第一千二百四十六条的赔偿责任及被侵权人故意致损的减轻责任，并辅以过错相抵、赔偿范围与行政责任，结构清晰可操作，仅个别来源编号与清单对应略欠严谨。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1393",
+      "swapped": true,
+      "a": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 1,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案X准确围绕刑法第一百九十三条展开，清晰区分“合同无效”与“合同虚假”，完整说明非法占有目的、数额较大及骗取贷款罪界限，引用规范且可操作；方案Y为source_only空回复，无实质法律分析，五项均显著失分。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0763",
+      "swapped": false,
+      "a": {
+        "accuracy": 4,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案Y完整准确复述了第四百三十三条的构成要件、两步救济及价款协议处分限制，实务要点具体可操作；方案X虽引用条文正确，但要件分析较简略，未充分强调“足以危害质权人权利”门槛及价款处分须经协议的限制，actionability与completeness略逊。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0222",
+      "swapped": true,
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 3,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X区分移交与未移交、代收与分摊，结论审慎且可操作，但引用了来源清单外的《民法典》第283条并混入指导案例65号，citation_fidelity扣分；方案Y误读指导案例65号得出业主共同承担结论，遗漏供水条例第二十九条核心规则，且未区分一般收费义务与居民住宅维护，准确性与完整性明显不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1379",
+      "swapped": false,
+      "a": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 1,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X为source_only空回复，无实质法律分析，各维度均显著偏低；方案Y准确引用刑法第224条、第266条，围绕行为场域、五种法定情形、对象及刑档差异展开比较，并提示真实合同与民事欺诈抗辩，结构清晰可操作，仅对主体差异及保护法益的展开略简，故小幅扣分。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0253",
+      "swapped": true,
+      "a": {
+        "accuracy": 3,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X准确区分保理人明知与否对保理合同及保证合同效力的影响，援引第七百六十三条、第六百八十二条及担保制度解释相关条款，并提示独立保函例外与责任上限，结构清晰可操作；方案Y遗漏第七百六十三条核心例外情形的完整分析，未涉及担保独立性约定无效、责任范围上限及时间效力等关键规则，且引用第三百八十八条与保证合同关联性较弱，实务指引明显不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1538",
+      "swapped": false,
+      "a": {
+        "accuracy": 2,
+        "completeness": 3,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X虽引用了第一千二百二十九条，但未围绕高度危险作业经污染或生态破坏致损时环境侵权责任的适用展开分析，且混入未在来源清单中的条文编号（如第一千一百七十一条、第一百七十九条）及无关指导案例135号，引用《生态环境法典》第一千零六十五条的效力与内容亦需核对；方案Y准确命中参考法条，区分了民事赔偿与生态修复责任，引证来源基本对应，结构清晰、可操作性强，整体优于方案X。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1417",
+      "swapped": true,
+      "a": {
+        "accuracy": 3,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X准确命中刑法第一百七十七条之一及司法解释数量标准，并明确点出罪数竞合为待核实缺口，虽未展开第二百一十条关联但整体更完整；方案Y仅复述条文，未给出数量门槛具体标准，也未处理“另行成立”的罪数关系，且表格混入无关情形，实质分析明显不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0955",
+      "swapped": false,
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案Y准确引用民法典第六百七十条明确预扣利息不合法，并区分合法性评价与本金认定，覆盖三个争点；方案X遗漏该核心条款，仅依赖司法解释第二十六条，合法性分析不足，且未区分合同整体效力，故方案Y更优。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0276",
+      "swapped": true,
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 2,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "winner": "B",
+      "comment": "方案X正确区分报酬与必要费用并命中第八百八十九条无偿保管规则，但未直接给出必要费用请求权基础且引用第九百零三条偏离参考法条；方案Y误用遗失物与无因管理条款，未命中第八百八十九条核心规则，准确性明显不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1128",
+      "swapped": false,
+      "a": {
+        "accuracy": 3,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案Y准确区分通道权属与例外情形，并给出协商、业委会主张、依第二百三十六条及第二百八十七条向法院请求排除妨害的完整救济路径，引用均在来源清单内；方案X遗漏核心第二百九十三条相邻关系条款及向法院请求解除妨碍的路径，且未核实通道性质，完整性、可操作性明显不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0811",
+      "swapped": true,
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案X准确覆盖旅游法第九、十、十一、十二条核心权利，并补充格式条款、安全责任例外及惩罚性赔偿，实务可操作性强；方案Y遗漏第十一条（特殊群体便利优惠）及第十条（人格尊严、民族风俗、宗教信仰受尊重）核心条款，且引用第三条、第十五条、第五十条偏离参考法条重点，权利列举不完整，故方案X更优。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0577",
+      "swapped": false,
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X误将土地承包经营权互换条文（民法典第334条、农村土地承包法第33条）作为宅基地互换依据，且错误要求向发包方备案，未命中参考法条核心条款，准确性、完整性与引用忠实度明显不足；方案Y正确以民法典第363条及土地管理法第62条为核心，围绕同一集体成员、一户一宅、面积标准、登记等要件展开，并提示规范缺口，结构清晰、可操作性强，整体优于方案X。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0106",
+      "swapped": true,
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 2,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X准确援引《反不正当竞争法》第七条及司法解释，完整分析混淆要件、例外与商标叠加路径，并提示待核实事实；方案Y虽结论方向正确，但混入指导案例47号、113号等无关案例，且未命中名称权核心依据，构成要件与例外分析较粗疏。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0492",
+      "swapped": false,
+      "a": {
+        "accuracy": 3,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案Y覆盖了可注册要素、禁用标志、三维标志、地名等核心条款，结构清晰且实务性强；但引用了来源清单外的司法解释条文编号，citation_fidelity应扣分。方案X遗漏禁用标志、可注册要素等关键内容，且引用来源清单外的第四条，完整性明显不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0549",
+      "swapped": true,
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X准确抓住地役权核心要件（需役地与提高自己不动产效益），并正确引用第三百七十二条，结构清晰、可操作性强；方案Y遗漏核心定义条款，误将书面形式与无偿作为认定关键，且对第三百七十七条的引用与解读明显错误，整体法律分析存在实质缺陷。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1002",
+      "swapped": false,
+      "a": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "A",
+      "comment": "方案X紧扣第九百四十四条直接给出违法结论，结构清晰、可操作；方案Y虽分析更细，但引用了来源清单外的《物业管理条例》条文编号（第四十四条、第六十四条）及民法典第二百八十七条、第六百五十四条，违反引用红线，citation_fidelity应扣分，故方案X略优。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0217",
+      "swapped": true,
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "winner": "B",
+      "comment": "方案X虽未直接命中参考法条《物业管理条例》第二十一条，但围绕最终用户缴费、代收委托与分摊规则展开条件判断，并提示核实供水合同与总表分表，结构清晰可操作；方案Y引用《民法典》第三百零二条、第九百四十四条偏离水费欠费责任核心，未区分建设单位、物业与供水关系，且未命中参考法条，准确性与完整性明显不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0174",
+      "swapped": false,
+      "a": {
+        "accuracy": 4,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案Y准确区分了第九百一十二条的通知义务与第九百一十三条的催告、紧急处置及事后通知义务，层次清晰、操作性强；方案X虽正确引用第九百一十三条并说明紧急处置与事后通知，但未提及第九百一十二条的通知义务，且对非紧急情形下催告与处置顺位的分析不够完整。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1116",
+      "swapped": true,
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X准确命中相邻通行核心条款第二百九十一条并展开必要便利、替代路线、排除妨害及行政查处路径，分析完整可操作；方案Y误将第二百九十二条（建造修缮利用相邻土地）作为核心依据，未命中第二百九十一条核心条款，且遗漏排除妨害、违法建设核查及调解前置等关键内容，要件表将事实直接标注为已发生缺乏论证，整体准确性与完整性明显不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0193",
+      "swapped": false,
+      "a": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 1,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X为source_only空回复，无实质法律分析，各维度均显著失分；方案Y准确援引民法典第180条不可抗力免责及第917条仓储保管责任，并补充第590条通知、证明义务与迟延履行不免责等关键例外，结构清晰、可操作性强，仅个别来源编号未在清单中明示略有瑕疵。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0439",
+      "swapped": true,
+      "a": {
+        "accuracy": 2,
+        "completeness": 3,
+        "citation_fidelity": 2,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 1,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "winner": "A",
+      "comment": "方案X为source_only空回复，无实质法律分析，各维度均显著偏低；方案Y虽结构清晰、列出三种无过失解除情形并给出维权步骤，但核心法律依据错误引用已废止的《劳动法》第二十六条而非《劳动合同法》第四十条，且遗漏“额外支付一个月工资”替代通知的关键规则，经济补偿计算口径亦不准确，accuracy与citation_fidelity应扣分。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0714",
+      "swapped": false,
+      "a": {
+        "accuracy": 4,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 3
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案Y准确区分撤销与解除/终止，完整覆盖第八百五十七条双要件及第五百六十三条、第五百八十条，并提示违约责任独立承担，实务指引更充分；方案X虽正确命中核心解除规则，但未回应撤销问题且分析较单薄。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0671",
+      "swapped": true,
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 2,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X准确围绕承租人独立受损权益与不构成重复起诉展开，援引利害关系、第三人参加及赔偿范围等条文，论证完整可操作；方案Y未命中参考法条核心条款，误将承租人救济主要导向民事诉讼，且引用与利害关系无关的被告资格规定，遗漏独立诉权与重复起诉分析，准确性、完整性及可操作性明显不足。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L1120",
+      "swapped": false,
+      "a": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 1,
+        "clarity": 1,
+        "actionability": 1
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 3,
+        "clarity": 4,
+        "actionability": 4
+      },
+      "winner": "B",
+      "comment": "方案X为source_only空回复，无实质法律分析，各维度显著低分；方案Y围绕相邻关系与环境污染侵权给出停止排放、赔偿及行政举报路径，并区分气味来源、提示证据固定，但引用了来源清单外的条文编号（如第二百八十八条、第二百三十六条等）及指导案例128号，citation_fidelity应扣分。",
+      "graded_by": "deepseek:deepseek-chat"
+    },
+    {
+      "id": "L0806",
+      "swapped": true,
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 3,
+        "actionability": 2
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 4,
+        "clarity": 5,
+        "actionability": 5
+      },
+      "winner": "B",
+      "comment": "方案X准确指出仅告知不属于本机关公开范围而不说明理由、不告知负责机关名称和联系方式属答复不完整、不合法，完整拆解第三十六条第（五）项三层义务并给出救济路径；方案Y结论错误地认定该告知行为合法，且将指导案例101号裁判要旨概括为“能明确指向其他机关应告知名称联系方式”，与案例实际内容不符，属引用失真，故方案X明显更优。",
+      "graded_by": "deepseek:deepseek-chat"
+    }
+  ]
+}

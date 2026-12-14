@@ -1,0 +1,277 @@
+{
+  "n": 15,
+  "wins": {
+    "B": 15,
+    "tie": 0,
+    "A": 0
+  },
+  "avg_baseline_A": {
+    "accuracy": 2.93,
+    "completeness": 2.2,
+    "citation_fidelity": 3.0,
+    "clarity": 2.2
+  },
+  "avg_optimized_B": {
+    "accuracy": 4.67,
+    "completeness": 4.47,
+    "citation_fidelity": 4.73,
+    "clarity": 4.27
+  },
+  "details": [
+    {
+      "a": {
+        "accuracy": 4,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 4
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5
+      },
+      "winner": "B",
+      "comment": "新版B在准确性和完整性上更优，直接引用劳动合同法第八十二条，明确回答了二倍工资的起算点，更符合问题要求。",
+      "id": "L0407"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 3
+      },
+      "winner": "B",
+      "comment": "新版B在准确性和引用严谨度上更优，且结构更清晰。",
+      "id": "L1215"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 2
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5
+      },
+      "winner": "B",
+      "comment": "新版B全面准确回答了问题，详细说明了逾期利息的计算规则，并正确引用了相关法条，结构清晰，无冗余信息。",
+      "id": "L0948"
+    },
+    {
+      "a": {
+        "accuracy": 4,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5
+      },
+      "winner": "B",
+      "comment": "新版B全面覆盖了旅行社解除合同的各类情形，包括旅游者原因和不可抗力等，引用法条准确且结构清晰。",
+      "id": "L0820"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 2
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 4
+      },
+      "winner": "B",
+      "comment": "新版B更全面准确地回答了问题，包括前科对金额门槛的影响和具体量刑标准，引用法条严谨。",
+      "id": "L1091"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 4,
+        "clarity": 4
+      },
+      "winner": "B",
+      "comment": "新版B更全面准确地回答了问题，避免了无关刑事标准的干扰，结构更清晰。",
+      "id": "L0126"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 1,
+        "citation_fidelity": 2,
+        "clarity": 1
+      },
+      "b": {
+        "accuracy": 3,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 2
+      },
+      "winner": "B",
+      "comment": "新版B更准确地引用了民法典相关条款，避免了旧版A的重复和无关引用。",
+      "id": "L0192"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 2
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 4
+      },
+      "winner": "B",
+      "comment": "新版B更全面准确地回答了问题，并引用了相关法条支持结论。",
+      "id": "L0307"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 2
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 4
+      },
+      "winner": "B",
+      "comment": "新版B更全面地引用了法条内容，准确回答了问题，且结构清晰。",
+      "id": "L1062"
+    },
+    {
+      "a": {
+        "accuracy": 2,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 2
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 4,
+        "citation_fidelity": 5,
+        "clarity": 5
+      },
+      "winner": "B",
+      "comment": "新版B直接引用城市房地产管理法第四十一条，明确赠与房屋需书面形式，准确且简洁。",
+      "id": "L1422"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 2
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 4
+      },
+      "winner": "B",
+      "comment": "新版B在法律准确性、要点完整性、引用严谨度和表达清晰度上均优于旧版A，特别是明确了作者与媒体的责任区分及例外情形。",
+      "id": "L0125"
+    },
+    {
+      "a": {
+        "accuracy": 4,
+        "completeness": 3,
+        "citation_fidelity": 3,
+        "clarity": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5
+      },
+      "winner": "B",
+      "comment": "新版B在准确性、完整性、引用严谨度和表达清晰度上均优于旧版A，提供了更全面的法律依据和更清晰的解释。",
+      "id": "L0450"
+    },
+    {
+      "a": {
+        "accuracy": 1,
+        "completeness": 1,
+        "citation_fidelity": 1,
+        "clarity": 1
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5
+      },
+      "winner": "B",
+      "comment": "新版B全面准确回答了问题，并引用了相关法条，结构清晰，无冗余信息。",
+      "id": "L0264"
+    },
+    {
+      "a": {
+        "accuracy": 3,
+        "completeness": 2,
+        "citation_fidelity": 3,
+        "clarity": 2
+      },
+      "b": {
+        "accuracy": 4,
+        "completeness": 4,
+        "citation_fidelity": 5,
+        "clarity": 4
+      },
+      "winner": "B",
+      "comment": "新版B更全面地回答了问题，包括欺诈导致劳动合同无效的法律后果和确认机构，引用法条准确且完整。",
+      "id": "L0396"
+    },
+    {
+      "a": {
+        "accuracy": 4,
+        "completeness": 3,
+        "citation_fidelity": 4,
+        "clarity": 3
+      },
+      "b": {
+        "accuracy": 5,
+        "completeness": 5,
+        "citation_fidelity": 5,
+        "clarity": 5
+      },
+      "winner": "B",
+      "comment": "新版B在准确性、完整性、引用严谨度和表达清晰度上均优于旧版A，特别是补充了海商法和善意取得的相关规定，使回答更加全面。",
+      "id": "L1069"
+    }
+  ]
+}

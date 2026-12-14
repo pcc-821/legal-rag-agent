@@ -1,0 +1,4 @@
+{"id":"archive-criminal","query":"检索刑法中关于盗窃罪的条款","kind":"statute","exact_ref":"中华人民共和国刑法第二百六十四条","expect":[["fx-criminal_law_2023","第二百六十四条"]]}
+{"id":"archive-civil","query":"民法典中约定违约金过分高于损失的条款","kind":"statute","exact_ref":"中华人民共和国民法典第五百八十五条","expect":[["flk-ff808081729d1efe01729d50b5c500bf","第五百八十五条"]]}
+{"id":"archive-labor","query":"劳动合同法中试用期内通知解除劳动合同的条款","kind":"statute","exact_ref":"中华人民共和国劳动合同法第三十七条","expect":[["flk-2c909fdd678bf17901678bf74d7106b3","第三十七条"]]}
+{"id":"archive-privacy","query":"个人积分享受服务时商家超范围收集个人信息，检索最小必要原则","kind":"statute","expect":[["flk-ff8081817b6472a3017b656cc2040044","第六条"]]}

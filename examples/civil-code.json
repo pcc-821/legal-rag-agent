@@ -1,0 +1,24 @@
+{
+  "document_id": "civil-code-sample",
+  "version": "2020 年通过 · 示例摘录",
+  "title": "中华人民共和国民法典",
+  "kind": "statute",
+  "publisher": "全国人民代表大会",
+  "authority": "法律",
+  "official_url": "https://www.court.gov.cn/zixun/xiangqing/233181.html",
+  "verified_on": "2026-12-05",
+  "anchors": [
+    {
+      "locator": "第五百零九条第一款",
+      "text": "当事人应当按照约定全面履行自己的义务。",
+      "effective_from": "2021-01-01",
+      "references": ["民法典第509条", "中华人民共和国民法典第五百零九条", "第509条"]
+    },
+    {
+      "locator": "第五百七十七条",
+      "text": "当事人一方不履行合同义务或者履行合同义务不符合约定的，应当承担继续履行、采取补救措施或者赔偿损失等违约责任。",
+      "effective_from": "2021-01-01",
+      "references": ["民法典第577条", "中华人民共和国民法典第五百七十七条", "第577条"]
+    }
+  ]
+}

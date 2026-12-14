@@ -1,0 +1,28 @@
+{"id":"P-B45","query":"破产债权申报期限","kind":"statute","exact_ref":"中华人民共和国企业破产法第四十五条","expect":[["flk-2c909fdd678bf17901678bf63c7c0343","第四十五条"]]}
+{"id":"P-B113","query":"普通债权分配顺序","kind":"statute","exact_ref":"中华人民共和国企业破产法第一百一十三条","expect":[["flk-2c909fdd678bf17901678bf63c7c0343","第一百一十三条"]]}
+{"id":"P-C712","query":"租房房东应负责维修","kind":"statute","exact_ref":"中华人民共和国民法典第七百一十二条","expect":[["flk-ff808081729d1efe01729d50b5c500bf","第七百一十二条"]]}
+{"id":"P-C713","query":"通知出租人后自行维修费用","kind":"statute","exact_ref":"中华人民共和国民法典第七百一十三条","expect":[["flk-ff808081729d1efe01729d50b5c500bf","第七百一十三条"]]}
+{"id":"P-L30","query":"单位拖欠工资及时足额支付","kind":"statute","exact_ref":"中华人民共和国劳动合同法第三十条","expect":[["flk-2c909fdd678bf17901678bf74d7106b3","第三十条"]]}
+{"id":"P-L82","query":"未签书面劳动合同二倍工资","kind":"statute","exact_ref":"中华人民共和国劳动合同法第八十二条","expect":[["flk-2c909fdd678bf17901678bf74d7106b3","第八十二条"]]}
+{"id":"P-A27","query":"离职追讨工资仲裁时效","kind":"statute","exact_ref":"中华人民共和国劳动争议调解仲裁法第二十七条","expect":[["flk-2c909fdd678bf17901678bf64f28039d","第二十七条"]]}
+{"id":"P-P25","query":"网购退货普通衣物、定作例外、退货运费","kind":"statute","exact_ref":"中华人民共和国消费者权益保护法第二十五条","expect":[["flk-2c909fdd678bf17901678bf7670606ef","第二十五条"]]}
+{"id":"P-O240","query":"公司简易注销股东承诺不实","kind":"statute","exact_ref":"中华人民共和国公司法第二百四十条","expect":[["flk-ff8081818c9108eb018cb6922f750c07","第二百四十条"]]}
+{"id":"P-C1198","query":"商场安全保障义务地面滑倒","kind":"statute","exact_ref":"中华人民共和国民法典第一千一百九十八条","expect":[["flk-ff808081729d1efe01729d50b5c500bf","第一千一百九十八条"]]}
+{"id":"P-C1179","query":"侵害身体需要赔偿医疗误工","kind":"statute","exact_ref":"中华人民共和国民法典第一千一百七十九条","expect":[["flk-ff808081729d1efe01729d50b5c500bf","第一千一百七十九条"]]}
+{"id":"P-J7","query":"劳动二倍工资例外不可抗力","kind":"statute","exact_ref":"最高人民法院关于审理劳动争议案件适用法律问题的解释（二）第七条","expect":[["flk-ff80818198a7eafa0199329bcc11687f","第七条"]]}
+{"id":"S-PRICE","query":"供货含税总价","kind":"contract","exact_ref":"第一条","expect":[["scenario-supply","第一条"]],"contracts":["scenario-supply"],"exclude_documents":["scenario-lease","scenario-labor","scenario-service","scenario-supply-local"]}
+{"id":"S-PAY","query":"最晚货款全部结清日期","kind":"contract","exact_ref":"第四条","expect":[["scenario-supply","第四条"]],"contracts":["scenario-supply"],"exclude_documents":["scenario-lease","scenario-labor","scenario-service","scenario-supply-local"]}
+{"id":"S-DELAY","query":"逾期每日万分之五和解除","kind":"contract","exact_ref":"第五条","expect":[["scenario-supply","第五条"]],"contracts":["scenario-supply"],"exclude_documents":["scenario-lease","scenario-labor","scenario-service","scenario-supply-local"]}
+{"id":"S-RETURN","query":"未付货款所有权保留及取回","kind":"contract","exact_ref":"第六条","expect":[["scenario-supply","第六条"]],"contracts":["scenario-supply"],"exclude_documents":["scenario-lease","scenario-labor","scenario-service","scenario-supply-local"]}
+{"id":"S-SURETY","query":"连带责任保证人与保证期间","kind":"contract","exact_ref":"第七条","expect":[["scenario-supply","第七条"]],"contracts":["scenario-supply"],"exclude_documents":["scenario-lease","scenario-labor","scenario-service","scenario-supply-local"]}
+{"id":"S-DELIVERY","query":"三批交付地点及验收","kind":"contract","exact_ref":"第三条","expect":[["scenario-supply","第三条"]],"contracts":["scenario-supply"],"exclude_documents":["scenario-lease","scenario-labor","scenario-service","scenario-supply-local"]}
+{"id":"S-FORUM","query":"住所地法院诉讼管辖","kind":"contract","exact_ref":"第八条","expect":[["scenario-supply","第八条"]],"contracts":["scenario-supply"],"exclude_documents":["scenario-lease","scenario-labor","scenario-service","scenario-supply-local"]}
+{"id":"X-LEASE","query":"租赁漏水与维修费用约定","kind":"contract","exact_ref":"第三条 维修责任","expect":[["scenario-lease","第三条 维修责任"]],"contracts":["scenario-lease"],"exclude_documents":["scenario-supply","scenario-labor","scenario-service","scenario-supply-local"]}
+{"id":"X-WAGE","query":"约定的工资数额与发薪时间","kind":"contract","exact_ref":"第二条 工资","expect":[["scenario-labor","第二条 工资"]],"contracts":["scenario-labor"],"exclude_documents":["scenario-supply","scenario-lease","scenario-service","scenario-supply-local"]}
+{"id":"X-SERVICE","query":"设备检修保修90日","kind":"contract","exact_ref":"第三条 保修","expect":[["scenario-service","第三条 保修"]],"contracts":["scenario-service"],"exclude_documents":["scenario-supply","scenario-lease","scenario-labor","scenario-supply-local"]}
+{"id":"Q-ONLINE","query":"网购普通商品，收货后第五天想无理由退掉，吊牌都在，谁付退回运费？","kind":"statute","expect":[["flk-2c909fdd678bf17901678bf7670606ef","第二十五条"]]}
+{"id":"Q-REPAIR","query":"出租屋漏水，通知房东后合理期限仍无人处理，能先维修再找对方报销吗？","kind":"statute","expect":[["flk-ff808081729d1efe01729d50b5c500bf","第七百一十三条"]]}
+{"id":"Q-CANCEL","query":"还有欠款没清偿，股东却承诺无债务并办理简易注销，他们要连带还款吗？","kind":"statute","expect":[["flk-ff8081818c9108eb018cb6922f750c07","第二百四十条"]]}
+{"id":"Q-PUBLIC-SAFETY","query":"逛商场遇地面积水摔伤，经营者没尽到安全保障义务，谁承担责任？","kind":"statute","expect":[["flk-ff808081729d1efe01729d50b5c500bf","第一千一百九十八条"]]}
+{"id":"Q-PAY","query":"每批验收后的账期以及最终结清日期","kind":"contract","contracts":["scenario-supply"],"expect":[["scenario-supply","第四条"]],"exclude_documents":["scenario-supply-local"]}
+{"id":"Q-SERVICE","query":"签过验收单以后同一个故障又出现，修理方要免费返修多久？","kind":"contract","contracts":["scenario-service"],"expect":[["scenario-service","第三条 保修"]],"exclude_documents":["scenario-supply","scenario-lease","scenario-labor"]}
