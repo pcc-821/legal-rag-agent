@@ -6,6 +6,7 @@
   <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-Agent%20Harness-9B1B1F?style=flat-square">
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-pgvector%20%2B%20PostgresSaver-336791?style=flat-square">
   <img alt="MCP" src="https://img.shields.io/badge/MCP-2024--11--05%20stdio-B47B2B?style=flat-square">
+  <img alt="License" src="https://img.shields.io/badge/License-MIT-green?style=flat-square">
 </p>
 
 基于 **LangGraph + PostgreSQL (`pgvector` + `PostgresSaver`) + Jieba/BM25 + Neo4j（可选）+ MCP** 构建的中国大陆法律咨询与办案工作台。系统坚持**先查证后作答、逐条声明可溯源、确定性金额零估算、私密合同严格权限隔离**，提供从**提问分诊 → 多路混合检索 → 双门控证据核验 → 顾问意见书 → 一键法律文书起草**的完整闭环体验。
@@ -360,9 +361,6 @@ node --test tests/test_workspace.mjs
 
 ---
 
-## 七、结题交付材料与开源说明
+## 七、开源与使用说明
 
-- **课程结题材料**（位于 [`docs/`](docs/)）：
-  - 结题答辩汇报 PPT：[`docs/结题答辩汇报-中文法律顾问Agent.pptx`](docs/结题答辩汇报-中文法律顾问Agent.pptx)
-  - 结题书面报告（Word / Markdown）：[`docs/结题书面报告-中文法律顾问Agent.docx`](docs/结题书面报告-中文法律顾问Agent.docx) · [`docs/结题书面报告-中文法律顾问Agent.md`](docs/结题书面报告-中文法律顾问Agent.md)
-- **许可与使用说明**：当前仓库暂未附加独立的 `LICENSE` 文件，项目代码与配套评测脚本用于学术实践与技术交流，如需对外二次分发请按团队约定补充对应开源协议文件（如 MIT / Apache-2.0）。
+- 本项目基于 [MIT License](LICENSE) 开源，可自由学习、修改、二次分发与商用，但需保留原始版权声明及许可声明；软件按“现状（AS IS）”提供，不附带任何明示或默示担保。
