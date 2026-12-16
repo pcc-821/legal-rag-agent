@@ -1,6 +1,27 @@
 # 中文法律咨询 Agent（Legal Counselor RAG Workbench）
 
-基于 **LangGraph + PostgreSQL (pgvector + PostgresSaver) + Jieba/BM25 + Neo4j（可选）+ MCP** 构建的中国大陆法律咨询与办案工作台。系统坚持**先查证后作答、逐条声明可溯源、确定性金额零估算、私密合同严格权限隔离**，并提供从**提问分诊 → 混合检索 → 证据审查 → 顾问意见书 → 一键法律文书起草**的完整闭环体验。
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-%E2%89%A53.11-16302B?style=flat-square&logo=python&logoColor=white">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-SSE%20Streaming-1B6B52?style=flat-square">
+  <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-Agent%20Harness-9B1B1F?style=flat-square">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-pgvector%20%2B%20PostgresSaver-336791?style=flat-square">
+  <img alt="MCP" src="https://img.shields.io/badge/MCP-2024--11--05%20stdio-B47B2B?style=flat-square">
+</p>
+
+基于 **LangGraph + PostgreSQL (`pgvector` + `PostgresSaver`) + Jieba/BM25 + Neo4j（可选）+ MCP** 构建的中国大陆法律咨询与办案工作台。系统坚持**先查证后作答、逐条声明可溯源、确定性金额零估算、私密合同严格权限隔离**，提供从**提问分诊 → 多路混合检索 → 双门控证据核验 → 顾问意见书 → 一键法律文书起草**的完整闭环体验。
+
+> **免责声明**：本项目为人工智能工程实践与科研探索成果，系统生成的法律分析、赔付测算及文书草稿仅供参考与辅助准备，**不构成执业律师正式法律意见**；涉及诉讼、仲裁或重大权益处分前，请务必由执业律师复核并结合各地最新裁判口径确认。
+
+**快捷导航**：[系统整体架构](#一系统整体架构) · [模型角色分工](#二agent-模型角色分工详解) · [免费/付费配置方案](#三模型配置方案免费版-vs-高质量付费版) · [实测性能与质量](#四实测性能与质量参考) · [快速启动与部署教程](#五快速启动与部署教程) · [自动化测试与安全边界](#六自动化测试与权限边界)
+
+<details>
+<summary><b>工作台实机界面预览（点击展开）</b></summary>
+
+| 办案工具箱（确定性法律计算器 + 4 类文书起草） | 一键关联上下文生成《劳动人事争议仲裁申请书》 |
+| :---: | :---: |
+| ![办案工具箱](docs/screenshots/workbench-tools.png) | ![劳动仲裁申请书弹窗](docs/screenshots/workbench-drafting.png) |
+
+</details>
 
 ---
 
@@ -177,67 +198,96 @@ EMBED_DIMENSIONS=1024
 
 ---
 
-## 四、实测性能与质量参考
+## 四、实测性能与质量参考（知识库快照 `323`：1,529 部法规 / 278 篇指导性案例）
 
 | 维度 | 方案配置 | 关键实测指标 |
 |---|---|---|
-| **千题法规检索（200 题均匀抽样）** | 本地 `qwen3-embedding:4b` + BM25 融合 + 层级/Doc2Query + 司法解释联动 | **Recall@15 = 75.08%**，**Recall@5 = 60.08%**，检索 P50 = **623 ms**（¥0） |
-| **千题法规检索（开启 Cross-Encoder 重排）** | 同上 + `Qwen/Qwen3-Reranker-4B` (Top-36) | **Recall@15 = 80.73%**，**Recall@12 = 79.03%**，**Recall@5 = 68.34%** |
-| **百题咨询全量（免费方案 A vs 历史基线）** | `Qwen/Qwen3-8B` + `DeepSeek-R1-0528-Qwen3-8B` + 本地 `qwen3-embedding:4b`（¥0） | 完整答复 **61%**（基线 4%），检索金标 **85%**（基线 71%），P50 **203.1s**（基线 309.9s），免费 5 维盲评 **88 胜 9 平 3 负**（均分 3.86–4.02） |
-| **百题咨询全量（付费方案 B1 + HyDE）** | 全链路 `deepseek:deepseek-chat` + `Qwen/Qwen3-Reranker-4B`（百题含盲评实付 ¥5.80） | P50 **25.6s**（比基线快 **12.1×**、比 A 快 **7.9×**），引用金标 **76%**，实质答复 **95%**，顾问报告 **94%**，零结构化失败；`deepseek-chat` 盲评胜方案 A **92 胜 2 平 6 负**（均分 **4.12–4.50/5.0**），零未核验案号 |
+| **千题法规检索（`n=1000`, `scored=984`）** | 本地 `qwen3-embedding:4b` + BM25 缓存融合 + 层级/Doc2Query + 司法解释联动 | **Recall@15 = 75.08%**（基线 63.71%），**Recall@5 = 63.16%**（基线 51.42%），检索 P50 = **623.3 ms**（基线 1,899.3 ms，快 **3.0×**，¥0） |
+| **200 题均匀分层抽样（本地 vs Cross-Encoder 重排）** | 同上，追加 `Qwen/Qwen3-Reranker-4B` (Top-36) | 本地 `R@15 = 76.41% / R@5 = 62.89% / P50 = 515.7 ms`；加重排后 **`Recall@15 = 80.73%`**（**+17.91 pp**）、**`Recall@12 = 79.03%`**、**`Recall@5 = 68.34%`**（**+18.42 pp**） |
+| **百题咨询全量（免费方案 A vs 历史基线）** | `Qwen/Qwen3-8B` + `DeepSeek-R1-0528-Qwen3-8B` + 本地 `qwen3-embedding:4b`（¥0） | 完整答复 **61%**（基线 4%），检索金标 **85%**（基线 71%），实质答复 **89%**，P50 **203.1s**（基线 309.9s），免费 5 维盲评 **88 胜 9 平 3 负**（均分 3.86–4.02），红线违规 **0/100** |
+| **百题咨询全量（付费方案 B1 + HyDE）** | 全链路 `deepseek:deepseek-chat` + `Qwen/Qwen3-Reranker-4B`（百题评估+盲评全程实付 ¥5.80） | P50 **25.6s**（比基线快 **12.1×**、比 A 快 **7.9×**），引用金标 **76%**，实质答复 **95%**，顾问报告 **94%**，零结构化失败；位置去偏 `deepseek-chat` 盲评胜方案 A **92 胜 2 平 6 负**（均分 **4.12–4.50/5.0**），零未核验案号 |
 
 ---
 
-## 五、快速启动与日常运维
+## 五、快速启动与部署教程
 
-### 5.1 初始化环境与数据库
+### 5.0 前置环境要求与获取源码
+
+开始部署前，请确认本机已具备以下基础环境：
+- **Git** 与 **Python >= 3.11**（推荐 3.11 或 3.12）
+- **Docker** 与 **Docker Compose**（用于启动 `pgvector` 数据库与可选全栈编排）
+- **Ollama**（本地运行 `qwen3-embedding:4b` 向量模型；离线抽取/兜底建议拉取 `qwen3:8b`）
+- **Node.js >= 20**（可选，仅运行前端工作台自动化单元测试时需要）
+
+```bash
+git clone https://github.com/pcc-821/legal-rag-agent.git
+cd legal-rag-agent
+```
+
+### 5.1 本地开发部署（Windows PowerShell / Linux & macOS）
+
+**1）创建虚拟环境、安装依赖并准备 `.env`：**
+
+<details open>
+<summary><b>Windows PowerShell</b></summary>
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -e ".[test]"
 Copy-Item .env.example .env
-# 生成工作台访问密钥并填入 .env 的 API_TOKENS={"demo":"<TOKEN>"}
+
+# 生成工作台访问密钥，并填入 .env 的 API_TOKENS={"demo":"<TOKEN>"}
 .\.venv\Scripts\python.exe -c "import secrets; print(secrets.token_urlsafe(32))"
+```
 
-# 启动 PostgreSQL (pgvector) 与 Neo4j（可选）
-docker compose up -d postgres neo4j
+</details>
 
-# 拉取本地向量与抽取/兜底模型
+<details>
+<summary><b>Linux / macOS (Bash)</b></summary>
+
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -e ".[test]"
+cp .env.example .env
+
+# 生成工作台访问密钥，并填入 .env 的 API_TOKENS={"demo":"<TOKEN>"}
+.venv/bin/python -c "import secrets; print(secrets.token_urlsafe(32))"
+```
+
+</details>
+
+> 请打开 `.env`，按上文 **第三节（方案 A 免费版 / 方案 B1 付费版）** 填入至少一个推理平台密钥（`SILICONFLOW_API_KEY` 或 `DEEPSEEK_API_KEY`）以及刚生成的 `API_TOKENS`。
+
+**2）启动数据库、拉取本地模型并初始化示例语料：**
+
+```powershell
+# 启动 PostgreSQL (pgvector) 与 Neo4j（仅法规咨询可只启动 postgres）
+docker compose up -d postgres
+# 如需演示私有合同图谱可运行：docker compose up -d postgres neo4j
+
+# 确保 Ollama 服务已运行，并拉取本地向量与抽取/兜底模型
 ollama pull qwen3-embedding:4b
 ollama pull qwen3:8b
+```
 
-# 初始化表结构与基础示例语料
+初始化数据库表结构并导入仓库自带的示例法规、指导性案例与合同（Linux/macOS 将 `.\.venv\Scripts\legal-agent.exe` 替换为 `.venv/bin/legal-agent`）：
+
+```powershell
 .\.venv\Scripts\legal-agent.exe init-db
 .\.venv\Scripts\legal-agent.exe ingest examples/civil-code.json
 .\.venv\Scripts\legal-agent.exe ingest examples/guiding-case-249.json
-.\.venv\Scripts\legal-agent.exe ingest examples/demo-contract.json --graph
+.\.venv\Scripts\legal-agent.exe ingest examples/demo-contract.json --graph   # 若未启动 neo4j 请去掉 --graph
+.\.venv\Scripts\legal-agent.exe build-bm25
 ```
 
 ### 5.2 启动 Web 工作台与页面功能
 
 ```powershell
+# Windows PowerShell（Linux/macOS 使用 .venv/bin/python）
 .\.venv\Scripts\python.exe -m uvicorn legal_agent.api:app --host 127.0.0.1 --port 8000
 ```
 
-### 5.2.1 Docker 一键编排部署（推荐服务器 / 团队分发）
-
-项目已内置 [`Dockerfile`](Dockerfile) 与 [`compose.yaml`](compose.yaml)，填写 `.env`（API Key 与 `API_TOKENS`）后即可一键拉起 `postgres + app`：
-
-```powershell
-# 构建并启动应用与 PostgreSQL（如需合同图谱可追加 neo4j）
-# 国内网络若直连 Docker Hub / PyPI 超时，可先设置环境变量：
-# $env:DOCKER_BASE_IMAGE="m.daocloud.io/docker.io/library/python:3.12-slim"; $env:PIP_INDEX_URL="https://pypi.tuna.tsinghua.edu.cn/simple"
-docker compose up -d --build app
-
-# 首次部署初始化数据库表结构
-docker compose exec app legal-agent init-db
-
-# 查看实时日志（容器默认通过 host.docker.internal:11434 访问宿主机 Ollama；
-# Linux/Windows/macOS 如需自定义宿主机 Ollama 地址，可设置 DOCKER_OLLAMA_URL）
-docker compose logs -f app
-```
-
-打开 `http://127.0.0.1:8000` 并填写 `.env` 中设置的访问密钥，包含 5 个核心功能页与 `/docs` OpenAPI 文档：
+看到 `Application startup complete.` 后，在浏览器打开 **`http://127.0.0.1:8000`**，点击右上角 **「设置访问密钥」** 填入 `.env` 中 `API_TOKENS` 对应密钥即可使用。系统内置 5 个功能页面与 `/docs` OpenAPI 文档：
 
 | 路径 | 页面名称 | 核心功能 |
 |---|---|---|
@@ -246,6 +296,35 @@ docker compose logs -f app
 | `/retrieval` | **检索验证** | 独立验证混合检索、BM25、向量与合同图谱各通道命中排名及原文溯源 |
 | `/consultation` | **法律咨询** | 典型场景速填、SSE 实时进度条、多轮澄清/追加合同、结构化顾问意见书、确定性测算卡、一键起草文书弹窗 |
 | `/tools` | **办案工具箱** | 四合一确定性法律计算器（2N 赔偿/逾期利息/诉讼费/法定时效）+ 四类高频法律文书一键起草与 `.md` 导出 |
+
+### 5.2.1 Docker Compose 一键编排部署（推荐服务器 / 团队分发）
+
+项目已内置 [`Dockerfile`](Dockerfile) 与 [`compose.yaml`](compose.yaml)。按以下步骤可在任意安装了 Docker 与 Ollama 的机器上快速拉起服务：
+
+1. **宿主机准备 Ollama 与 `.env`**：
+   - 在宿主机安装并启动 Ollama，执行 `ollama pull qwen3-embedding:4b`（Linux 宿主机需配置 `OLLAMA_HOST=0.0.0.0` 以允许容器通过 `host.docker.internal:11434` 访问；自定义地址可设置 `DOCKER_OLLAMA_URL`）。
+   - 复制配置文件 `cp .env.example .env`（PowerShell 用 `Copy-Item .env.example .env`），填写推理 API Key 与 `API_TOKENS`。
+2. **构建并启动应用与 PostgreSQL**：
+   ```powershell
+   # 国内网络若直连 Docker Hub / PyPI 超时，可先按需设置镜像源环境变量：
+   # $env:DOCKER_BASE_IMAGE="m.daocloud.io/docker.io/library/python:3.12-slim"; $env:PIP_INDEX_URL="https://pypi.tuna.tsinghua.edu.cn/simple"
+   docker compose up -d --build app
+   ```
+3. **初始化数据库与导入示例数据**：
+   ```powershell
+   # 初始化表结构
+   docker compose exec app legal-agent init-db
+
+   # 复制示例数据进容器并导入（也可跳过命令行，直接在浏览器访问 /ingest 页面上传入库）
+   docker compose cp examples app:/tmp/examples
+   docker compose exec app legal-agent ingest /tmp/examples/civil-code.json
+   docker compose exec app legal-agent ingest /tmp/examples/guiding-case-249.json
+   docker compose exec app legal-agent build-bm25
+
+   # 查看实时运行日志
+   docker compose logs -f app
+   ```
+4. **访问验收**：浏览器打开 `http://127.0.0.1:8000`（如修改过端口请替换 `${APP_PORT}`），点击右上角 **「设置访问密钥」** 填入 `.env` 中的 Token 即可开始使用。
 
 ### 5.3 常用 CLI 维护与 MCP 服务
 
@@ -278,3 +357,12 @@ node --test tests/test_workspace.mjs
 
 - **私有合同严格隔离**：网页或 CLI 导入的合同强制绑定 `owner` 账号；仅在勾选授权并显式关联当前咨询时才进入检索与模型视野。通过 `legal-agent revoke-contract <id> --owner <owner>` 撤权后，原咨询回看、引用原文查看及一键起草文书都会立即隐藏并拦截已撤权内容。
 - **防幻觉硬约束**：所有裁判案号必须在核验来源中真实存在，禁止输出未核实的已废止旧法名称与未授权法条号；文书草稿中未提供的当事人身份、住所地、账号等隐私字段统一保留 `[待填写：...]` 占位符。
+
+---
+
+## 七、结题交付材料与开源说明
+
+- **课程结题材料**（位于 [`docs/`](docs/)）：
+  - 结题答辩汇报 PPT：[`docs/结题答辩汇报-中文法律顾问Agent.pptx`](docs/结题答辩汇报-中文法律顾问Agent.pptx)
+  - 结题书面报告（Word / Markdown）：[`docs/结题书面报告-中文法律顾问Agent.docx`](docs/结题书面报告-中文法律顾问Agent.docx) · [`docs/结题书面报告-中文法律顾问Agent.md`](docs/结题书面报告-中文法律顾问Agent.md)
+- **许可与使用说明**：当前仓库暂未附加独立的 `LICENSE` 文件，项目代码与配套评测脚本用于学术实践与技术交流，如需对外二次分发请按团队约定补充对应开源协议文件（如 MIT / Apache-2.0）。
